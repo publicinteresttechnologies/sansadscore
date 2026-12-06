@@ -1,6 +1,6 @@
 {
-  "last_source_collection": "05 December 2026",
-  "generated_at": "2026-12-05T14:09:55.850339+00:00",
+  "last_source_collection": "06 December 2026",
+  "generated_at": "2026-12-06T14:18:40.149519+00:00",
   "summary_note": "Compact deploy-safe source summary. The full source ledger is retained in history when available but not deployed as a large static asset.",
   "connector_counts": {
     "written_questions_api": 5000
