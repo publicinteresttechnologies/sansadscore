@@ -1,15 +1,15 @@
 {
-  "last_source_collection": "19 December 2026",
-  "generated_at": "2026-12-19T10:36:26.487565+00:00",
+  "last_source_collection": "20 December 2026",
+  "generated_at": "2026-12-20T10:45:55.277154+00:00",
   "summary_note": "Compact deploy-safe source summary. The full source ledger is retained in history when available but not deployed as a large static asset.",
   "connector_counts": {
     "written_questions_api": 5000
   },
   "audit_status_counts": {
-    "no_match": 3535,
+    "no_match": 3534,
     "skipped_fast_mode": 6500,
     "todo_not_implemented": 650,
-    "used_in_score": 365
+    "used_in_score": 366
   },
   "members": [
     {
@@ -33604,6 +33604,15 @@
           "constituency": "Uxbridge and South Ruislip",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to help ensure that local communities and faith groups can access support through the Places of Worship Renewal Fund. 902636 Department for Digital, Culture, Media and Sport 2026-12-10T00:00:00 2026-12-17T00:00:00…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5339,
+          "mp_name": "Danny Beales",
+          "constituency": "Uxbridge and South Ruislip",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, how many (a) automated bot accounts and (b) third-party user profiles the Driver and Vehicle Standards Agency has suspended or blocked for unauthorized scraping or reselling of practical driving test bookings i Driving Tests 52616 Department for Transport 2026-12-14T00:00:0…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -33633,15 +33642,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps she is taking to ensure that the experiences of women rough sleeping are taken into account in the development of Government homelessness policies. Sleeping Rough: Women 50680 Ministry of Housing, Communities and Local Government 2…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5339,
-          "mp_name": "Danny Beales",
-          "constituency": "Uxbridge and South Ruislip",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps she has agreed with the Minister for Women and Equalities to improve the identification of women experiencing rough sleeping who are not captured in official statistic Sleeping Rough: Women 50679 Ministry of Housing, Communities an…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -33664,7 +33664,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 8,
+          "records_found": 9,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -33850,7 +33850,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 8,
+      "source_records_count": 9,
       "source_audit_count": 17
     },
     {
@@ -40418,7 +40418,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 9,
+          "records_found": 6,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -40604,7 +40604,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 9,
+      "source_records_count": 6,
       "source_audit_count": 17
     },
     {
@@ -84029,6 +84029,15 @@
           "constituency": "Spelthorne",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what discussions she has had with football governing bodies on improving standards of governance in football. Football: Governing Bodies 902644 Department for Digital, Culture, Media and Sport 2026-12-10T00:00:00 2026-12-17T00:00:00 {\"id\": 1973406, \"…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5332,
+          "mp_name": "Lincoln Jopp",
+          "constituency": "Spelthorne",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, how many biological males are in HMP Bronzefield. HMP Bronzefield: Prisoners 50216 Ministry of Justice 2026-12-07T00:00:00 2026-12-09T00:00:00 {\"id\": 1968831, \"askingMemberId\": 5332, \"askingMember\": null, \"house\": \"Commons\", \"memberHasInterest\": false, \"dateTabled\": \"2026-12-…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -84071,7 +84080,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 3,
+          "records_found": 4,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -84257,7 +84266,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 3,
+      "source_records_count": 4,
       "source_audit_count": 17
     },
     {
@@ -90962,7 +90971,17 @@
       "member_id": 5124,
       "mp_name": "Markus Campbell-Savours",
       "constituency": "Penrith and Solway",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 5124,
+          "mp_name": "Markus Campbell-Savours",
+          "constituency": "Penrith and Solway",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she is taking steps with Cabinet colleagues to support Swim England's work to improve children's access to swimming lessons. 902641 Department for Digital, Culture, Media and Sport 2026-12-10T00:00:00 2026-12-17T00:00:00 {\"id\": 1973411, \"aski…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 5124,
@@ -90982,9 +91001,9 @@
           "constituency": "Penrith and Solway",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 1,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -91169,7 +91188,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 1,
       "source_audit_count": 17
     },
     {
