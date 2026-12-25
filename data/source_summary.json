@@ -1,6 +1,6 @@
 {
-  "last_source_collection": "24 December 2026",
-  "generated_at": "2026-12-24T12:18:50.923877+00:00",
+  "last_source_collection": "25 December 2026",
+  "generated_at": "2026-12-25T12:03:43.783551+00:00",
   "summary_note": "Compact deploy-safe source summary. The full source ledger is retained in history when available but not deployed as a large static asset.",
   "connector_counts": {
     "written_questions_api": 5000
@@ -40143,6 +40143,24 @@
           "constituency": "Sleaford and North Hykeham",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, when she plans to answer WPQ 46382. Department for Digital, Culture, Media and Sport: Written Questions 49348 Department for Digital, Culture, Media and Sport 2026-12-03T00:00:00 2026-12-08T00:00:00 {\"id\": 1968048, \"askingMemberId\": 4592, \"askingMemb…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4592,
+          "mp_name": "Dr Caroline Johnson",
+          "constituency": "Sleaford and North Hykeham",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, on how many occasions in (a) 2024, (b) 2025 and (c) 2026 (i) she and (ii) Ministers in her Department held meetings with Ministers in the Department of Health and Social Care at which ac Brain: Injuries 46382 Department for Digital, Culture, Media an…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4592,
+          "mp_name": "Dr Caroline Johnson",
+          "constituency": "Sleaford and North Hykeham",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Education: To ask the Secretary of State for Education, when she plans to answer WPQ 45837. Department for Education: Written Questions 49345 Department for Education 2026-12-03T00:00:00 2026-12-08T00:00:00 {\"id\": 1968045, \"askingMemberId\": 4592, \"askingMember\": null, \"house\": \"Commons\", \"memberHasInterest\": false, \"dateTabled\":…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -40162,24 +40180,6 @@
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, on how many occasions in (a) 2024, (b) 2025 and (c) 2026 (i) she and (ii) Ministers in her Department held meetings with Ministers in the Department of Health and Social Care at which acquired brain injury was Brain: Injuries 45838 Department for Transport 2026-11-23T00:00:…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 4592,
-          "mp_name": "Dr Caroline Johnson",
-          "constituency": "Sleaford and North Hykeham",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the oral contribution made by the Minister for Social Care and Mental Health during the debate on maternity services on 2 December 2026, whether she has set the target to close the Blac Maternal Mortality: Ethnic Groups 49225 Department of Health an…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 4592,
-          "mp_name": "Dr Caroline Johnson",
-          "constituency": "Sleaford and North Hykeham",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the reasons for the continuing rise in cases of lead exposure in children. Lead: Health Hazards 49759 Department of Health and Social Care 2026-12-04T00:00:00 2026-12-09T00:00:00 {\"id\": 1968548, \"askingMemberId\": 4592, \"askingMem…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
@@ -40203,7 +40203,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 9,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -40389,7 +40389,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 9,
       "source_audit_count": 17
     },
     {
@@ -61664,7 +61664,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 199,
+          "records_found": 196,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -61850,7 +61850,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 199,
+      "source_records_count": 196,
       "source_audit_count": 17
     },
     {
@@ -135903,6 +135903,15 @@
           "constituency": "South Holland and The Deepings",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, whether her Department permits civil servants to use AI agents. Department for Transport: Artificial Intelligence 51173 Department for Transport 2026-12-09T00:00:00 2026-12-14T00:00:00 {\"id\": 1970285, \"askingMemberId\": 350, \"askingMember\": null, \"house\": \"Commons\", \"memberH…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 350,
+          "mp_name": "Sir John Hayes",
+          "constituency": "South Holland and The Deepings",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether Ministers from her Department have met representatives of Manchester City Football Club since July 2024. Department for Digital, Culture, Media and Sport: Manchester City FC 50316 Department for Digital, Culture, Media and Sport 2026-12-07T00…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -135932,15 +135941,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department permits civil servants to use AI agents. Department of Health and Social Care: Artificial Intelligence 51171 Department of Health and Social Care 2026-12-09T00:00:00 2026-12-14T00:00:00 {\"id\": 1970283, \"askingMemberId\": 350, \"askingMember…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 350,
-          "mp_name": "Sir John Hayes",
-          "constituency": "South Holland and The Deepings",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department permits civil servants to use AI agents. Department for Digital, Culture, Media and Sport: Artificial Intelligence 52119 Department for Digital, Culture, Media and Sport 2026-12-11T00:00:00 2026-12-15T00:00:00 {\"id\": 1971506, \"…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -135963,7 +135963,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 61,
+          "records_found": 62,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -136149,7 +136149,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 61,
+      "source_records_count": 62,
       "source_audit_count": 17
     },
     {
