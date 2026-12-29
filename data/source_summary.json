@@ -1,6 +1,6 @@
 {
-  "last_source_collection": "28 December 2026",
-  "generated_at": "2026-12-28T14:05:09.307028+00:00",
+  "last_source_collection": "29 December 2026",
+  "generated_at": "2026-12-29T13:33:56.385188+00:00",
   "summary_note": "Compact deploy-safe source summary. The full source ledger is retained in history when available but not deployed as a large static asset.",
   "connector_counts": {
     "written_questions_api": 5000
@@ -5783,7 +5783,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 26,
+          "records_found": 25,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -5969,7 +5969,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 26,
+      "source_records_count": 25,
       "source_audit_count": 17
     },
     {
@@ -53890,7 +53890,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 11,
+          "records_found": 10,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -54076,7 +54076,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 11,
+      "source_records_count": 10,
       "source_audit_count": 17
     },
     {
@@ -61664,7 +61664,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 196,
+          "records_found": 194,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -61850,7 +61850,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 196,
+      "source_records_count": 194,
       "source_audit_count": 17
     },
     {
@@ -104995,6 +104995,15 @@
           "constituency": "Slough",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what recent steps his Department has taken to reduce child poverty rates among single-parent households. Poverty: Children 51040 Department for Work and Pensions 2026-12-09T00:00:00 2026-12-14T00:00:00 {\"id\": 1970352, \"askingMemberId\": 4638, \"askingMember\": null, \"h…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4638,
+          "mp_name": "Mr Tanmanjeet Singh Dhesi",
+          "constituency": "Slough",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what recent discussions she has had with energy suppliers regarding the support they can provide to museums that are registered charities. Energy: Museums and Galleries 51962 Department for Energy Security and Net Zero 2026-12-10T00:00:00 2026-12-14T00:00…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -105024,15 +105033,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what recent assessment has been made of the adequacy of pay for (a) school staff and (b) teachers in Slough. Schools: Slough 51973 Department for Education 2026-12-10T00:00:00 2026-12-14T00:00:00 {\"id\": 1971073, \"askingMemberId\": 4638, \"askingMember\": null, \"house\": \"Common…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 4638,
-          "mp_name": "Mr Tanmanjeet Singh Dhesi",
-          "constituency": "Slough",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what recent steps have been taken to improve (a) teacher and (b) school staff retention in (i) Slough and (ii) Berkshire. Schools: Berkshire 51972 Department for Education 2026-12-10T00:00:00 2026-12-14T00:00:00 {\"id\": 1971072, \"askingMemberId\": 4638, \"askingMember\": null,…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -105055,7 +105055,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 30,
+          "records_found": 31,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -105241,7 +105241,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 30,
+      "source_records_count": 31,
       "source_audit_count": 17
     },
     {
@@ -139597,6 +139597,33 @@
           "constituency": "North Norfolk",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, with reference to the Answers to Questions 46381 and 48095, what assessment she has made of the difference between the reported number of state-funded schools located within Middle layer Super Output Areas qual Schools: Finance 50415 Department for Education 2026-12-07T00:0…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5164,
+          "mp_name": "Steff Aquarone",
+          "constituency": "North Norfolk",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what was the total number of schools within MSOAs which qualified for falling rolls funding in each of the last three academic years. Schools: Finance 46381 Department for Education 2026-11-24T00:00:00 2026-11-27T00:00:00 {\"id\": 1963358, \"askingMemberId\": 5164, \"askingMembe…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5164,
+          "mp_name": "Steff Aquarone",
+          "constituency": "North Norfolk",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, how many schools did her Department approve the closure or amalgamation of within MSOAs which qualified for falling rolls funding in each of the last three academic years. Schools: Closures 39499 Department for Education 2026-10-29T00:00:00 2026-11-03T00:00:00 {\"id\": 195498…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5164,
+          "mp_name": "Steff Aquarone",
+          "constituency": "North Norfolk",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Education: To ask the Secretary of State for Education, in what circumstances her Department will reconsider a substantive decision to close an academy prior to the termination of its funding agreement. Academies: Closures 51914 Department for Education 2026-12-10T00:00:00 2026-12-15T00:00:00 {\"id\": 1971114, \"askingMemberId\": 51…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -139607,33 +139634,6 @@
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Education: To ask the Secretary of State for Education, whether she will retrospectively apply revised guidance on the closure of academies by mutual agreement, published on 3 December 2026, to proposed academy closures for which a closure decision has not yet been Academies: Closures 51913 Department for Education 2026-12-10T00…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5164,
-          "mp_name": "Steff Aquarone",
-          "constituency": "North Norfolk",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, if she will review decisions to close small and rural academies which have not yet been implemented to assess their consistency with the principles set out in the Strategic School Place Planning Framework publi Academies: Closures 51910 Department for Education 2026-12-10T0…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5164,
-          "mp_name": "Steff Aquarone",
-          "constituency": "North Norfolk",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Treasury: To ask the Chancellor of the Exchequer, whether his Department has considered the potential merits of taking household income and household heating costs into account when determining liability for the Winter Fuel Payment charge. Winter Fuel Payment 52073 Treasury 2026-12-10T00:00:00 2026-12-15T00:00:00 {\"id\": 1970935…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5164,
-          "mp_name": "Steff Aquarone",
-          "constituency": "North Norfolk",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Treasury: To ask the Chancellor of the Exchequer, what assessment his Department has made of the potential impact of the individual income threshold for the Winter Fuel Payment charge on widowed pensioners whose income exceeds that threshold as a result of receivin Winter Fuel Payment: Eligibility 52072 Treasury 2026-12-10T00:0…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
@@ -139657,7 +139657,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 8,
+          "records_found": 11,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -139843,7 +139843,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 8,
+      "source_records_count": 11,
       "source_audit_count": 17
     },
     {

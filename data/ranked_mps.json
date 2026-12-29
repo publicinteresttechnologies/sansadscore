@@ -1,5 +1,5 @@
 {
-  "last_updated": "28 December 2026",
+  "last_updated": "29 December 2026",
   "versions": {
     "scoring_model": "0.3.3",
     "data_schema": "0.3.1",
@@ -378,12 +378,12 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "D++",
-      "score": 45.1,
+      "score": 45.3,
       "variables": {
         "Constituency Work": 66.0,
-        "Parliamentary Work": 33.0,
+        "Parliamentary Work": 33.8,
         "Delivery Track": 15.0,
-        "Public Value": 34.65
+        "Public Value": 34.93
       },
       "legal_flag": "",
       "verdict": "Public score reflects strongest visible metric: Constituency Work. Weakest visible metric: Delivery Track.",
@@ -394,18 +394,18 @@
         "edms_count": 0,
         "focus_items_count": 0,
         "votes_count": 0,
-        "written_questions_count": 30,
+        "written_questions_count": 31,
         "local_questions_count": 13,
-        "manual_source_records_count": 30,
-        "written_questions_total": 30,
+        "manual_source_records_count": 31,
+        "written_questions_total": 31,
         "written_questions_local": 13,
         "written_questions_by_department": {
           "Department for Transport": 10,
           "Department for Business, Innovation, Science and Trade": 3,
+          "Department for Work and Pensions": 3,
           "Department of Health and Social Care": 3,
           "Department for Digital, Culture, Media and Sport": 2,
           "Department for Education": 2,
-          "Department for Work and Pensions": 2,
           "Ministry of Housing, Communities and Local Government": 2,
           "Ministry of Justice": 2,
           "Cabinet Office": 1,
@@ -431,12 +431,12 @@
         "travel_costs": null,
         "accommodation_costs": null,
         "cost_context_available": false,
-        "official_source_records_count": 30,
-        "parliament_source_records_count": 30,
+        "official_source_records_count": 31,
+        "parliament_source_records_count": 31,
         "media_source_records_count": 0,
         "mp_website_records_count": 0,
         "promise_records_count": 0,
-        "action_records_count": 30,
+        "action_records_count": 31,
         "follow_up_records_count": 0,
         "verified_outcome_records_count": 0,
         "public_value_records_count": 0,
@@ -452,9 +452,9 @@
         "data_schema_version": "0.3.1",
         "source_policy_version": "0.3.0",
         "methodology_version": "0.3.3",
-        "base_public_score": 38.65,
+        "base_public_score": 38.93,
         "evidence_confidence_multiplier": 0.96,
-        "confidence_adjusted_score": 37.1,
+        "confidence_adjusted_score": 37.37,
         "need_alignment_score": 50.0,
         "need_alignment_label": "Neutral: no reliable context data",
         "constituency_need_categories": [],
@@ -467,7 +467,7 @@
         ],
         "category_alignment_count": 0,
         "category_alignment_ratio": 0.0,
-        "pre_peer_score": 39.03,
+        "pre_peer_score": 39.26,
         "confidence_label": "Moderate confidence",
         "calculation_notes": [
           "Base score uses visible public metrics and published weights.",
@@ -482,13 +482,13 @@
         "role_peer_percentile": 99.69,
         "rank_within_role_peer_group": 3,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 45.1,
-        "final_score": 45.1,
+        "role_adjusted_score": 45.3,
+        "final_score": 45.3,
         "public_metrics": {
-          "Activity": 44.4,
+          "Activity": 45.72,
           "Local Focus": 67.17,
           "Delivery": 9.75,
-          "Public Value": 54.25,
+          "Public Value": 54.45,
           "Proof": 63.5
         },
         "public_metric_order": [
@@ -499,8 +499,8 @@
           "Proof"
         ]
       },
-      "base_public_score": 38.65,
-      "confidence_adjusted_score": 37.1,
+      "base_public_score": 38.93,
+      "confidence_adjusted_score": 37.37,
       "need_alignment_score": 50.0,
       "need_alignment_label": "Neutral: no reliable context data",
       "confidence_label": "Moderate confidence",
@@ -509,7 +509,7 @@
       "role_peer_percentile": 99.69,
       "rank_within_role_peer_group": 3,
       "role_peer_group_size": 649,
-      "final_score": 45.1,
+      "final_score": 45.3,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -518,10 +518,10 @@
         "Proof"
       ],
       "public_metrics": {
-        "Activity": 44.4,
+        "Activity": 45.72,
         "Local Focus": 67.17,
         "Delivery": 9.75,
-        "Public Value": 54.25,
+        "Public Value": 54.45,
         "Proof": 63.5
       },
       "public_metric_rules": {
@@ -558,14 +558,14 @@
         "edms_count": 0,
         "focus_items_count": 0,
         "votes_count": 0,
-        "written_questions_count": 196,
+        "written_questions_count": 194,
         "local_questions_count": 6,
-        "manual_source_records_count": 196,
-        "written_questions_total": 196,
+        "manual_source_records_count": 194,
+        "written_questions_total": 194,
         "written_questions_local": 6,
         "written_questions_by_department": {
           "Foreign, Commonwealth and Development Office": 37,
-          "Department for Business, Innovation, Science and Trade": 24,
+          "Department for Business, Innovation, Science and Trade": 22,
           "Treasury": 21,
           "Home Office": 18,
           "Department for Environment, Food and Rural Affairs": 15,
@@ -597,12 +597,12 @@
         "travel_costs": null,
         "accommodation_costs": null,
         "cost_context_available": false,
-        "official_source_records_count": 196,
-        "parliament_source_records_count": 196,
+        "official_source_records_count": 194,
+        "parliament_source_records_count": 194,
         "media_source_records_count": 0,
         "mp_website_records_count": 0,
         "promise_records_count": 0,
-        "action_records_count": 196,
+        "action_records_count": 194,
         "follow_up_records_count": 0,
         "verified_outcome_records_count": 0,
         "public_value_records_count": 0,
@@ -8419,160 +8419,6 @@
       "rank": 52
     },
     {
-      "photo_url": "https://members-api.parliament.uk/api/Members/5203/Thumbnail",
-      "name": "Alison Griffiths",
-      "constituency": "Bognor Regis and Littlehampton",
-      "party": "Conservative",
-      "role": "Backbench / standard MP",
-      "role_note": "No public role evidence matched a specialist Commons role.",
-      "grade": "D",
-      "score": 33.01,
-      "variables": {
-        "Constituency Work": 25.5,
-        "Parliamentary Work": 29.8,
-        "Delivery Track": 15.0,
-        "Public Value": 19.35
-      },
-      "legal_flag": "",
-      "verdict": "Public score reflects strongest visible metric: Parliamentary Work. Weakest visible metric: Delivery Track.",
-      "source_url": "https://members.parliament.uk/member/5203/contact",
-      "raw": {
-        "member_id": 5203,
-        "registered_interests_count": 0,
-        "edms_count": 0,
-        "focus_items_count": 0,
-        "votes_count": 0,
-        "written_questions_count": 26,
-        "local_questions_count": 1,
-        "manual_source_records_count": 26,
-        "written_questions_total": 26,
-        "written_questions_local": 1,
-        "written_questions_by_department": {
-          "Department for Transport": 20,
-          "Treasury": 3,
-          "Department for Environment, Food and Rural Affairs": 2,
-          "Cabinet Office": 1
-        },
-        "oral_questions_total": 0,
-        "oral_questions_local": 0,
-        "commons_votes_total": 0,
-        "edms_signed": 0,
-        "bill_sponsor_count": 0,
-        "bill_backer_count": 0,
-        "committee_memberships_count": 0,
-        "committee_inquiries_count": 0,
-        "committee_publications_count": 0,
-        "registered_interests_total": 0,
-        "registered_interests_categories": {},
-        "speech_count": 0,
-        "local_speech_mentions": 0,
-        "total_office_spend": null,
-        "staffing_spend": null,
-        "travel_costs": null,
-        "accommodation_costs": null,
-        "cost_context_available": false,
-        "official_source_records_count": 26,
-        "parliament_source_records_count": 26,
-        "media_source_records_count": 0,
-        "mp_website_records_count": 0,
-        "promise_records_count": 0,
-        "action_records_count": 26,
-        "follow_up_records_count": 0,
-        "verified_outcome_records_count": 0,
-        "public_value_records_count": 0,
-        "evidence_strength_average": 80.0,
-        "source_diversity_count": 1,
-        "data_completeness_score": 50.0,
-        "media_dependency_ratio": 0.0,
-        "mp_self_claim_ratio": 0.0,
-        "interests_api_records_count": 0,
-        "interests_api_categories": {},
-        "interests_api_affects": "Proof only",
-        "score_model_version": "0.3.3",
-        "data_schema_version": "0.3.1",
-        "source_policy_version": "0.3.0",
-        "methodology_version": "0.3.3",
-        "base_public_score": 23.24,
-        "evidence_confidence_multiplier": 0.96,
-        "confidence_adjusted_score": 22.31,
-        "need_alignment_score": 50.0,
-        "need_alignment_label": "Neutral: no reliable context data",
-        "constituency_need_categories": [],
-        "mp_activity_categories": [
-          "crime_policing",
-          "flooding_environment",
-          "transport"
-        ],
-        "category_alignment_count": 0,
-        "category_alignment_ratio": 0.0,
-        "pre_peer_score": 26.46,
-        "confidence_label": "Moderate confidence",
-        "calculation_notes": [
-          "Base score uses visible public metrics and published weights.",
-          "The public UI exposes five calculable metrics: Activity, Local Focus, Delivery, Public Value and Proof.",
-          "Local conditions outside an MP's control are not directly scored.",
-          "Need alignment only tests whether visible public activity matches visible public context.",
-          "Role peer percentile compares MPs with broadly similar Commons roles.",
-          "Source diversity is thin; this is reflected in the Proof metric and methods panel.",
-          "No verified official outcome record has been detected yet."
-        ],
-        "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 91.98,
-        "rank_within_role_peer_group": 53,
-        "role_peer_group_size": 649,
-        "role_adjusted_score": 33.01,
-        "final_score": 33.01,
-        "public_metrics": {
-          "Activity": 39.14,
-          "Local Focus": 26.92,
-          "Delivery": 9.75,
-          "Public Value": 31.55,
-          "Proof": 63.5
-        },
-        "public_metric_order": [
-          "Activity",
-          "Local Focus",
-          "Delivery",
-          "Public Value",
-          "Proof"
-        ]
-      },
-      "base_public_score": 23.24,
-      "confidence_adjusted_score": 22.31,
-      "need_alignment_score": 50.0,
-      "need_alignment_label": "Neutral: no reliable context data",
-      "confidence_label": "Moderate confidence",
-      "score_model_version": "0.3.3",
-      "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 91.98,
-      "rank_within_role_peer_group": 53,
-      "role_peer_group_size": 649,
-      "final_score": 33.01,
-      "public_metric_order": [
-        "Activity",
-        "Local Focus",
-        "Delivery",
-        "Public Value",
-        "Proof"
-      ],
-      "public_metrics": {
-        "Activity": 39.14,
-        "Local Focus": 26.92,
-        "Delivery": 9.75,
-        "Public Value": 31.55,
-        "Proof": 63.5
-      },
-      "public_metric_rules": {
-        "Activity": "Parliamentary activity score combining formal activity metric, written questions, votes and auditable action records.",
-        "Local Focus": "Local-facing score combining constituency work, constituency-linked written questions and visible issue alignment.",
-        "Delivery": "Follow-through score combining delivery-track metric, follow-up records and verified official outcome records.",
-        "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
-        "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
-      },
-      "boost_url": "https://members.parliament.uk/member/5203/contact",
-      "rank": 53
-    },
-    {
       "photo_url": "https://members-api.parliament.uk/api/Members/1409/Thumbnail",
       "name": "Mr Gregory Campbell",
       "constituency": "East Londonderry",
@@ -8580,7 +8426,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "D",
-      "score": 32.92,
+      "score": 32.94,
       "variables": {
         "Constituency Work": 30.0,
         "Parliamentary Work": 25.0,
@@ -8682,11 +8528,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 91.82,
-        "rank_within_role_peer_group": 54,
+        "role_peer_percentile": 91.98,
+        "rank_within_role_peer_group": 53,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 32.92,
-        "final_score": 32.92,
+        "role_adjusted_score": 32.94,
+        "final_score": 32.94,
         "public_metrics": {
           "Activity": 31.25,
           "Local Focus": 30.83,
@@ -8709,10 +8555,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 91.82,
-      "rank_within_role_peer_group": 54,
+      "role_peer_percentile": 91.98,
+      "rank_within_role_peer_group": 53,
       "role_peer_group_size": 649,
-      "final_score": 32.92,
+      "final_score": 32.94,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -8735,7 +8581,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/1409/contact",
-      "rank": 54
+      "rank": 53
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5109/Thumbnail",
@@ -8745,7 +8591,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "D",
-      "score": 32.86,
+      "score": 32.88,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 33.8,
@@ -8837,11 +8683,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 91.67,
-        "rank_within_role_peer_group": 55,
+        "role_peer_percentile": 91.82,
+        "rank_within_role_peer_group": 54,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 32.86,
-        "final_score": 32.86,
+        "role_adjusted_score": 32.88,
+        "final_score": 32.88,
         "public_metrics": {
           "Activity": 45.72,
           "Local Focus": 23.0,
@@ -8864,10 +8710,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 91.67,
-      "rank_within_role_peer_group": 55,
+      "role_peer_percentile": 91.82,
+      "rank_within_role_peer_group": 54,
       "role_peer_group_size": 649,
-      "final_score": 32.86,
+      "final_score": 32.88,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -8890,7 +8736,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5109/contact",
-      "rank": 55
+      "rank": 54
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/4269/Thumbnail",
@@ -8900,7 +8746,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "D",
-      "score": 32.85,
+      "score": 32.86,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 33.8,
@@ -8998,11 +8844,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 91.51,
-        "rank_within_role_peer_group": 56,
+        "role_peer_percentile": 91.67,
+        "rank_within_role_peer_group": 55,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 32.85,
-        "final_score": 32.85,
+        "role_adjusted_score": 32.86,
+        "final_score": 32.86,
         "public_metrics": {
           "Activity": 45.72,
           "Local Focus": 23.0,
@@ -9025,10 +8871,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 91.51,
-      "rank_within_role_peer_group": 56,
+      "role_peer_percentile": 91.67,
+      "rank_within_role_peer_group": 55,
       "role_peer_group_size": 649,
-      "final_score": 32.85,
+      "final_score": 32.86,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -9051,6 +8897,160 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/4269/contact",
+      "rank": 55
+    },
+    {
+      "photo_url": "https://members-api.parliament.uk/api/Members/5203/Thumbnail",
+      "name": "Alison Griffiths",
+      "constituency": "Bognor Regis and Littlehampton",
+      "party": "Conservative",
+      "role": "Backbench / standard MP",
+      "role_note": "No public role evidence matched a specialist Commons role.",
+      "grade": "D",
+      "score": 32.76,
+      "variables": {
+        "Constituency Work": 25.5,
+        "Parliamentary Work": 29.0,
+        "Delivery Track": 15.0,
+        "Public Value": 19.07
+      },
+      "legal_flag": "",
+      "verdict": "Public score reflects strongest visible metric: Parliamentary Work. Weakest visible metric: Delivery Track.",
+      "source_url": "https://members.parliament.uk/member/5203/contact",
+      "raw": {
+        "member_id": 5203,
+        "registered_interests_count": 0,
+        "edms_count": 0,
+        "focus_items_count": 0,
+        "votes_count": 0,
+        "written_questions_count": 25,
+        "local_questions_count": 1,
+        "manual_source_records_count": 25,
+        "written_questions_total": 25,
+        "written_questions_local": 1,
+        "written_questions_by_department": {
+          "Department for Transport": 20,
+          "Department for Environment, Food and Rural Affairs": 2,
+          "Treasury": 2,
+          "Cabinet Office": 1
+        },
+        "oral_questions_total": 0,
+        "oral_questions_local": 0,
+        "commons_votes_total": 0,
+        "edms_signed": 0,
+        "bill_sponsor_count": 0,
+        "bill_backer_count": 0,
+        "committee_memberships_count": 0,
+        "committee_inquiries_count": 0,
+        "committee_publications_count": 0,
+        "registered_interests_total": 0,
+        "registered_interests_categories": {},
+        "speech_count": 0,
+        "local_speech_mentions": 0,
+        "total_office_spend": null,
+        "staffing_spend": null,
+        "travel_costs": null,
+        "accommodation_costs": null,
+        "cost_context_available": false,
+        "official_source_records_count": 25,
+        "parliament_source_records_count": 25,
+        "media_source_records_count": 0,
+        "mp_website_records_count": 0,
+        "promise_records_count": 0,
+        "action_records_count": 25,
+        "follow_up_records_count": 0,
+        "verified_outcome_records_count": 0,
+        "public_value_records_count": 0,
+        "evidence_strength_average": 80.0,
+        "source_diversity_count": 1,
+        "data_completeness_score": 50.0,
+        "media_dependency_ratio": 0.0,
+        "mp_self_claim_ratio": 0.0,
+        "interests_api_records_count": 0,
+        "interests_api_categories": {},
+        "interests_api_affects": "Proof only",
+        "score_model_version": "0.3.3",
+        "data_schema_version": "0.3.1",
+        "source_policy_version": "0.3.0",
+        "methodology_version": "0.3.3",
+        "base_public_score": 22.96,
+        "evidence_confidence_multiplier": 0.96,
+        "confidence_adjusted_score": 22.04,
+        "need_alignment_score": 50.0,
+        "need_alignment_label": "Neutral: no reliable context data",
+        "constituency_need_categories": [],
+        "mp_activity_categories": [
+          "crime_policing",
+          "flooding_environment",
+          "transport"
+        ],
+        "category_alignment_count": 0,
+        "category_alignment_ratio": 0.0,
+        "pre_peer_score": 26.23,
+        "confidence_label": "Moderate confidence",
+        "calculation_notes": [
+          "Base score uses visible public metrics and published weights.",
+          "The public UI exposes five calculable metrics: Activity, Local Focus, Delivery, Public Value and Proof.",
+          "Local conditions outside an MP's control are not directly scored.",
+          "Need alignment only tests whether visible public activity matches visible public context.",
+          "Role peer percentile compares MPs with broadly similar Commons roles.",
+          "Source diversity is thin; this is reflected in the Proof metric and methods panel.",
+          "No verified official outcome record has been detected yet."
+        ],
+        "role_peer_group": "Backbench / standard MP",
+        "role_peer_percentile": 91.51,
+        "rank_within_role_peer_group": 56,
+        "role_peer_group_size": 649,
+        "role_adjusted_score": 32.76,
+        "final_score": 32.76,
+        "public_metrics": {
+          "Activity": 37.83,
+          "Local Focus": 26.92,
+          "Delivery": 9.75,
+          "Public Value": 31.35,
+          "Proof": 63.5
+        },
+        "public_metric_order": [
+          "Activity",
+          "Local Focus",
+          "Delivery",
+          "Public Value",
+          "Proof"
+        ]
+      },
+      "base_public_score": 22.96,
+      "confidence_adjusted_score": 22.04,
+      "need_alignment_score": 50.0,
+      "need_alignment_label": "Neutral: no reliable context data",
+      "confidence_label": "Moderate confidence",
+      "score_model_version": "0.3.3",
+      "role_peer_group": "Backbench / standard MP",
+      "role_peer_percentile": 91.51,
+      "rank_within_role_peer_group": 56,
+      "role_peer_group_size": 649,
+      "final_score": 32.76,
+      "public_metric_order": [
+        "Activity",
+        "Local Focus",
+        "Delivery",
+        "Public Value",
+        "Proof"
+      ],
+      "public_metrics": {
+        "Activity": 37.83,
+        "Local Focus": 26.92,
+        "Delivery": 9.75,
+        "Public Value": 31.35,
+        "Proof": 63.5
+      },
+      "public_metric_rules": {
+        "Activity": "Parliamentary activity score combining formal activity metric, written questions, votes and auditable action records.",
+        "Local Focus": "Local-facing score combining constituency work, constituency-linked written questions and visible issue alignment.",
+        "Delivery": "Follow-through score combining delivery-track metric, follow-up records and verified official outcome records.",
+        "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
+        "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
+      },
+      "boost_url": "https://members.parliament.uk/member/5203/contact",
       "rank": 56
     },
     {
@@ -20437,6 +20437,159 @@
       "rank": 129
     },
     {
+      "photo_url": "https://members-api.parliament.uk/api/Members/5164/Thumbnail",
+      "name": "Steff Aquarone",
+      "constituency": "North Norfolk",
+      "party": "Liberal Democrat",
+      "role": "Backbench / standard MP",
+      "role_note": "No public role evidence matched a specialist Commons role.",
+      "grade": "F",
+      "score": 27.56,
+      "variables": {
+        "Constituency Work": 21.0,
+        "Parliamentary Work": 17.8,
+        "Delivery Track": 15.0,
+        "Public Value": 13.58
+      },
+      "legal_flag": "",
+      "verdict": "Public score reflects strongest visible metric: Constituency Work. Weakest visible metric: Public Value.",
+      "source_url": "https://members.parliament.uk/member/5164/contact",
+      "raw": {
+        "member_id": 5164,
+        "registered_interests_count": 0,
+        "edms_count": 0,
+        "focus_items_count": 0,
+        "votes_count": 0,
+        "written_questions_count": 11,
+        "local_questions_count": 0,
+        "manual_source_records_count": 11,
+        "written_questions_total": 11,
+        "written_questions_local": 0,
+        "written_questions_by_department": {
+          "Department for Education": 6,
+          "Treasury": 3,
+          "Cabinet Office": 2
+        },
+        "oral_questions_total": 0,
+        "oral_questions_local": 0,
+        "commons_votes_total": 0,
+        "edms_signed": 0,
+        "bill_sponsor_count": 0,
+        "bill_backer_count": 0,
+        "committee_memberships_count": 0,
+        "committee_inquiries_count": 0,
+        "committee_publications_count": 0,
+        "registered_interests_total": 0,
+        "registered_interests_categories": {},
+        "speech_count": 0,
+        "local_speech_mentions": 0,
+        "total_office_spend": null,
+        "staffing_spend": null,
+        "travel_costs": null,
+        "accommodation_costs": null,
+        "cost_context_available": false,
+        "official_source_records_count": 11,
+        "parliament_source_records_count": 11,
+        "media_source_records_count": 0,
+        "mp_website_records_count": 0,
+        "promise_records_count": 0,
+        "action_records_count": 11,
+        "follow_up_records_count": 0,
+        "verified_outcome_records_count": 0,
+        "public_value_records_count": 0,
+        "evidence_strength_average": 80.0,
+        "source_diversity_count": 1,
+        "data_completeness_score": 40.0,
+        "media_dependency_ratio": 0.0,
+        "mp_self_claim_ratio": 0.0,
+        "interests_api_records_count": 0,
+        "interests_api_categories": {},
+        "interests_api_affects": "Proof only",
+        "score_model_version": "0.3.3",
+        "data_schema_version": "0.3.1",
+        "source_policy_version": "0.3.0",
+        "methodology_version": "0.3.3",
+        "base_public_score": 17.43,
+        "evidence_confidence_multiplier": 0.96,
+        "confidence_adjusted_score": 16.73,
+        "need_alignment_score": 50.0,
+        "need_alignment_label": "Neutral: no reliable context data",
+        "constituency_need_categories": [],
+        "mp_activity_categories": [
+          "education",
+          "employment_income",
+          "transport"
+        ],
+        "category_alignment_count": 0,
+        "category_alignment_ratio": 0.0,
+        "pre_peer_score": 21.72,
+        "confidence_label": "Moderate confidence",
+        "calculation_notes": [
+          "Base score uses visible public metrics and published weights.",
+          "The public UI exposes five calculable metrics: Activity, Local Focus, Delivery, Public Value and Proof.",
+          "Local conditions outside an MP's control are not directly scored.",
+          "Need alignment only tests whether visible public activity matches visible public context.",
+          "Role peer percentile compares MPs with broadly similar Commons roles.",
+          "Source diversity is thin; this is reflected in the Proof metric and methods panel.",
+          "No verified official outcome record has been detected yet."
+        ],
+        "role_peer_group": "Backbench / standard MP",
+        "role_peer_percentile": 80.09,
+        "rank_within_role_peer_group": 130,
+        "role_peer_group_size": 649,
+        "role_adjusted_score": 27.56,
+        "final_score": 27.56,
+        "public_metrics": {
+          "Activity": 19.42,
+          "Local Focus": 23.0,
+          "Delivery": 9.75,
+          "Public Value": 27.51,
+          "Proof": 60.0
+        },
+        "public_metric_order": [
+          "Activity",
+          "Local Focus",
+          "Delivery",
+          "Public Value",
+          "Proof"
+        ]
+      },
+      "base_public_score": 17.43,
+      "confidence_adjusted_score": 16.73,
+      "need_alignment_score": 50.0,
+      "need_alignment_label": "Neutral: no reliable context data",
+      "confidence_label": "Moderate confidence",
+      "score_model_version": "0.3.3",
+      "role_peer_group": "Backbench / standard MP",
+      "role_peer_percentile": 80.09,
+      "rank_within_role_peer_group": 130,
+      "role_peer_group_size": 649,
+      "final_score": 27.56,
+      "public_metric_order": [
+        "Activity",
+        "Local Focus",
+        "Delivery",
+        "Public Value",
+        "Proof"
+      ],
+      "public_metrics": {
+        "Activity": 19.42,
+        "Local Focus": 23.0,
+        "Delivery": 9.75,
+        "Public Value": 27.51,
+        "Proof": 60.0
+      },
+      "public_metric_rules": {
+        "Activity": "Parliamentary activity score combining formal activity metric, written questions, votes and auditable action records.",
+        "Local Focus": "Local-facing score combining constituency work, constituency-linked written questions and visible issue alignment.",
+        "Delivery": "Follow-through score combining delivery-track metric, follow-up records and verified official outcome records.",
+        "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
+        "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
+      },
+      "boost_url": "https://members.parliament.uk/member/5164/contact",
+      "rank": 130
+    },
+    {
       "photo_url": "https://members-api.parliament.uk/api/Members/5319/Thumbnail",
       "name": "Robin Swann",
       "constituency": "South Antrim",
@@ -20444,7 +20597,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 27.56,
+      "score": 27.54,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 17.8,
@@ -20536,158 +20689,6 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 80.09,
-        "rank_within_role_peer_group": 130,
-        "role_peer_group_size": 649,
-        "role_adjusted_score": 27.56,
-        "final_score": 27.56,
-        "public_metrics": {
-          "Activity": 19.42,
-          "Local Focus": 23.0,
-          "Delivery": 9.75,
-          "Public Value": 27.51,
-          "Proof": 60.0
-        },
-        "public_metric_order": [
-          "Activity",
-          "Local Focus",
-          "Delivery",
-          "Public Value",
-          "Proof"
-        ]
-      },
-      "base_public_score": 17.43,
-      "confidence_adjusted_score": 16.73,
-      "need_alignment_score": 50.0,
-      "need_alignment_label": "Neutral: no reliable context data",
-      "confidence_label": "Moderate confidence",
-      "score_model_version": "0.3.3",
-      "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 80.09,
-      "rank_within_role_peer_group": 130,
-      "role_peer_group_size": 649,
-      "final_score": 27.56,
-      "public_metric_order": [
-        "Activity",
-        "Local Focus",
-        "Delivery",
-        "Public Value",
-        "Proof"
-      ],
-      "public_metrics": {
-        "Activity": 19.42,
-        "Local Focus": 23.0,
-        "Delivery": 9.75,
-        "Public Value": 27.51,
-        "Proof": 60.0
-      },
-      "public_metric_rules": {
-        "Activity": "Parliamentary activity score combining formal activity metric, written questions, votes and auditable action records.",
-        "Local Focus": "Local-facing score combining constituency work, constituency-linked written questions and visible issue alignment.",
-        "Delivery": "Follow-through score combining delivery-track metric, follow-up records and verified official outcome records.",
-        "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
-        "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
-      },
-      "boost_url": "https://members.parliament.uk/member/5319/contact",
-      "rank": 130
-    },
-    {
-      "photo_url": "https://members-api.parliament.uk/api/Members/4778/Thumbnail",
-      "name": "Greg Smith",
-      "constituency": "Mid Buckinghamshire",
-      "party": "Conservative",
-      "role": "Backbench / standard MP",
-      "role_note": "No public role evidence matched a specialist Commons role.",
-      "grade": "F",
-      "score": 27.54,
-      "variables": {
-        "Constituency Work": 21.0,
-        "Parliamentary Work": 17.8,
-        "Delivery Track": 15.0,
-        "Public Value": 13.58
-      },
-      "legal_flag": "",
-      "verdict": "Public score reflects strongest visible metric: Constituency Work. Weakest visible metric: Public Value.",
-      "source_url": "https://members.parliament.uk/member/4778/contact",
-      "raw": {
-        "member_id": 4778,
-        "registered_interests_count": 0,
-        "edms_count": 0,
-        "focus_items_count": 0,
-        "votes_count": 0,
-        "written_questions_count": 11,
-        "local_questions_count": 0,
-        "manual_source_records_count": 11,
-        "written_questions_total": 11,
-        "written_questions_local": 0,
-        "written_questions_by_department": {
-          "Department for Transport": 8,
-          "Cabinet Office": 2,
-          "Treasury": 1
-        },
-        "oral_questions_total": 0,
-        "oral_questions_local": 0,
-        "commons_votes_total": 0,
-        "edms_signed": 0,
-        "bill_sponsor_count": 0,
-        "bill_backer_count": 0,
-        "committee_memberships_count": 0,
-        "committee_inquiries_count": 0,
-        "committee_publications_count": 0,
-        "registered_interests_total": 0,
-        "registered_interests_categories": {},
-        "speech_count": 0,
-        "local_speech_mentions": 0,
-        "total_office_spend": null,
-        "staffing_spend": null,
-        "travel_costs": null,
-        "accommodation_costs": null,
-        "cost_context_available": false,
-        "official_source_records_count": 11,
-        "parliament_source_records_count": 11,
-        "media_source_records_count": 0,
-        "mp_website_records_count": 0,
-        "promise_records_count": 0,
-        "action_records_count": 11,
-        "follow_up_records_count": 0,
-        "verified_outcome_records_count": 0,
-        "public_value_records_count": 0,
-        "evidence_strength_average": 80.0,
-        "source_diversity_count": 1,
-        "data_completeness_score": 40.0,
-        "media_dependency_ratio": 0.0,
-        "mp_self_claim_ratio": 0.0,
-        "interests_api_records_count": 0,
-        "interests_api_categories": {},
-        "interests_api_affects": "Proof only",
-        "score_model_version": "0.3.3",
-        "data_schema_version": "0.3.1",
-        "source_policy_version": "0.3.0",
-        "methodology_version": "0.3.3",
-        "base_public_score": 17.43,
-        "evidence_confidence_multiplier": 0.96,
-        "confidence_adjusted_score": 16.73,
-        "need_alignment_score": 50.0,
-        "need_alignment_label": "Neutral: no reliable context data",
-        "constituency_need_categories": [],
-        "mp_activity_categories": [
-          "housing",
-          "transport"
-        ],
-        "category_alignment_count": 0,
-        "category_alignment_ratio": 0.0,
-        "pre_peer_score": 21.72,
-        "confidence_label": "Moderate confidence",
-        "calculation_notes": [
-          "Base score uses visible public metrics and published weights.",
-          "The public UI exposes five calculable metrics: Activity, Local Focus, Delivery, Public Value and Proof.",
-          "Local conditions outside an MP's control are not directly scored.",
-          "Need alignment only tests whether visible public activity matches visible public context.",
-          "Role peer percentile compares MPs with broadly similar Commons roles.",
-          "Source diversity is thin; this is reflected in the Proof metric and methods panel.",
-          "No verified official outcome record has been detected yet."
-        ],
-        "role_peer_group": "Backbench / standard MP",
         "role_peer_percentile": 79.94,
         "rank_within_role_peer_group": 131,
         "role_peer_group_size": 649,
@@ -20697,7 +20698,7 @@
           "Activity": 19.42,
           "Local Focus": 23.0,
           "Delivery": 9.75,
-          "Public Value": 21.51,
+          "Public Value": 27.51,
           "Proof": 60.0
         },
         "public_metric_order": [
@@ -20730,7 +20731,7 @@
         "Activity": 19.42,
         "Local Focus": 23.0,
         "Delivery": 9.75,
-        "Public Value": 21.51,
+        "Public Value": 27.51,
         "Proof": 60.0
       },
       "public_metric_rules": {
@@ -20740,7 +20741,7 @@
         "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
-      "boost_url": "https://members.parliament.uk/member/4778/contact",
+      "boost_url": "https://members.parliament.uk/member/5319/contact",
       "rank": 131
     },
     {
@@ -22599,6 +22600,157 @@
       "rank": 143
     },
     {
+      "photo_url": "https://members-api.parliament.uk/api/Members/4778/Thumbnail",
+      "name": "Greg Smith",
+      "constituency": "Mid Buckinghamshire",
+      "party": "Conservative",
+      "role": "Backbench / standard MP",
+      "role_note": "No public role evidence matched a specialist Commons role.",
+      "grade": "F",
+      "score": 27.12,
+      "variables": {
+        "Constituency Work": 21.0,
+        "Parliamentary Work": 17.0,
+        "Delivery Track": 15.0,
+        "Public Value": 13.3
+      },
+      "legal_flag": "",
+      "verdict": "Public score reflects strongest visible metric: Constituency Work. Weakest visible metric: Public Value.",
+      "source_url": "https://members.parliament.uk/member/4778/contact",
+      "raw": {
+        "member_id": 4778,
+        "registered_interests_count": 0,
+        "edms_count": 0,
+        "focus_items_count": 0,
+        "votes_count": 0,
+        "written_questions_count": 10,
+        "local_questions_count": 0,
+        "manual_source_records_count": 10,
+        "written_questions_total": 10,
+        "written_questions_local": 0,
+        "written_questions_by_department": {
+          "Department for Transport": 8,
+          "Cabinet Office": 2
+        },
+        "oral_questions_total": 0,
+        "oral_questions_local": 0,
+        "commons_votes_total": 0,
+        "edms_signed": 0,
+        "bill_sponsor_count": 0,
+        "bill_backer_count": 0,
+        "committee_memberships_count": 0,
+        "committee_inquiries_count": 0,
+        "committee_publications_count": 0,
+        "registered_interests_total": 0,
+        "registered_interests_categories": {},
+        "speech_count": 0,
+        "local_speech_mentions": 0,
+        "total_office_spend": null,
+        "staffing_spend": null,
+        "travel_costs": null,
+        "accommodation_costs": null,
+        "cost_context_available": false,
+        "official_source_records_count": 10,
+        "parliament_source_records_count": 10,
+        "media_source_records_count": 0,
+        "mp_website_records_count": 0,
+        "promise_records_count": 0,
+        "action_records_count": 10,
+        "follow_up_records_count": 0,
+        "verified_outcome_records_count": 0,
+        "public_value_records_count": 0,
+        "evidence_strength_average": 80.0,
+        "source_diversity_count": 1,
+        "data_completeness_score": 40.0,
+        "media_dependency_ratio": 0.0,
+        "mp_self_claim_ratio": 0.0,
+        "interests_api_records_count": 0,
+        "interests_api_categories": {},
+        "interests_api_affects": "Proof only",
+        "score_model_version": "0.3.3",
+        "data_schema_version": "0.3.1",
+        "source_policy_version": "0.3.0",
+        "methodology_version": "0.3.3",
+        "base_public_score": 17.14,
+        "evidence_confidence_multiplier": 0.96,
+        "confidence_adjusted_score": 16.45,
+        "need_alignment_score": 50.0,
+        "need_alignment_label": "Neutral: no reliable context data",
+        "constituency_need_categories": [],
+        "mp_activity_categories": [
+          "housing",
+          "transport"
+        ],
+        "category_alignment_count": 0,
+        "category_alignment_ratio": 0.0,
+        "pre_peer_score": 21.48,
+        "confidence_label": "Moderate confidence",
+        "calculation_notes": [
+          "Base score uses visible public metrics and published weights.",
+          "The public UI exposes five calculable metrics: Activity, Local Focus, Delivery, Public Value and Proof.",
+          "Local conditions outside an MP's control are not directly scored.",
+          "Need alignment only tests whether visible public activity matches visible public context.",
+          "Role peer percentile compares MPs with broadly similar Commons roles.",
+          "Source diversity is thin; this is reflected in the Proof metric and methods panel.",
+          "No verified official outcome record has been detected yet."
+        ],
+        "role_peer_group": "Backbench / standard MP",
+        "role_peer_percentile": 77.93,
+        "rank_within_role_peer_group": 144,
+        "role_peer_group_size": 649,
+        "role_adjusted_score": 27.12,
+        "final_score": 27.12,
+        "public_metrics": {
+          "Activity": 18.1,
+          "Local Focus": 23.0,
+          "Delivery": 9.75,
+          "Public Value": 21.31,
+          "Proof": 60.0
+        },
+        "public_metric_order": [
+          "Activity",
+          "Local Focus",
+          "Delivery",
+          "Public Value",
+          "Proof"
+        ]
+      },
+      "base_public_score": 17.14,
+      "confidence_adjusted_score": 16.45,
+      "need_alignment_score": 50.0,
+      "need_alignment_label": "Neutral: no reliable context data",
+      "confidence_label": "Moderate confidence",
+      "score_model_version": "0.3.3",
+      "role_peer_group": "Backbench / standard MP",
+      "role_peer_percentile": 77.93,
+      "rank_within_role_peer_group": 144,
+      "role_peer_group_size": 649,
+      "final_score": 27.12,
+      "public_metric_order": [
+        "Activity",
+        "Local Focus",
+        "Delivery",
+        "Public Value",
+        "Proof"
+      ],
+      "public_metrics": {
+        "Activity": 18.1,
+        "Local Focus": 23.0,
+        "Delivery": 9.75,
+        "Public Value": 21.31,
+        "Proof": 60.0
+      },
+      "public_metric_rules": {
+        "Activity": "Parliamentary activity score combining formal activity metric, written questions, votes and auditable action records.",
+        "Local Focus": "Local-facing score combining constituency work, constituency-linked written questions and visible issue alignment.",
+        "Delivery": "Follow-through score combining delivery-track metric, follow-up records and verified official outcome records.",
+        "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
+        "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
+      },
+      "boost_url": "https://members.parliament.uk/member/4778/contact",
+      "rank": 144
+    },
+    {
       "photo_url": "https://members-api.parliament.uk/api/Members/5030/Thumbnail",
       "name": "Dr Simon Opher",
       "constituency": "Stroud",
@@ -22606,7 +22758,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 27.12,
+      "score": 27.11,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 17.0,
@@ -22696,11 +22848,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 77.93,
-        "rank_within_role_peer_group": 144,
+        "role_peer_percentile": 77.78,
+        "rank_within_role_peer_group": 145,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 27.12,
-        "final_score": 27.12,
+        "role_adjusted_score": 27.11,
+        "final_score": 27.11,
         "public_metrics": {
           "Activity": 18.1,
           "Local Focus": 23.0,
@@ -22723,10 +22875,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 77.93,
-      "rank_within_role_peer_group": 144,
+      "role_peer_percentile": 77.78,
+      "rank_within_role_peer_group": 145,
       "role_peer_group_size": 649,
-      "final_score": 27.12,
+      "final_score": 27.11,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -22749,7 +22901,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5030/contact",
-      "rank": 144
+      "rank": 145
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5212/Thumbnail",
@@ -22759,7 +22911,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 27.11,
+      "score": 27.09,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 17.0,
@@ -22856,11 +23008,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 77.78,
-        "rank_within_role_peer_group": 145,
+        "role_peer_percentile": 77.62,
+        "rank_within_role_peer_group": 146,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 27.11,
-        "final_score": 27.11,
+        "role_adjusted_score": 27.09,
+        "final_score": 27.09,
         "public_metrics": {
           "Activity": 18.1,
           "Local Focus": 23.0,
@@ -22883,10 +23035,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 77.78,
-      "rank_within_role_peer_group": 145,
+      "role_peer_percentile": 77.62,
+      "rank_within_role_peer_group": 146,
       "role_peer_group_size": 649,
-      "final_score": 27.11,
+      "final_score": 27.09,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -22909,7 +23061,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5212/contact",
-      "rank": 145
+      "rank": 146
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5357/Thumbnail",
@@ -22919,7 +23071,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 27.09,
+      "score": 27.08,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 17.0,
@@ -23007,11 +23159,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 77.62,
-        "rank_within_role_peer_group": 146,
+        "role_peer_percentile": 77.47,
+        "rank_within_role_peer_group": 147,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 27.09,
-        "final_score": 27.09,
+        "role_adjusted_score": 27.08,
+        "final_score": 27.08,
         "public_metrics": {
           "Activity": 18.1,
           "Local Focus": 23.0,
@@ -23034,10 +23186,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 77.62,
-      "rank_within_role_peer_group": 146,
+      "role_peer_percentile": 77.47,
+      "rank_within_role_peer_group": 147,
       "role_peer_group_size": 649,
-      "final_score": 27.09,
+      "final_score": 27.08,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -23060,7 +23212,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5357/contact",
-      "rank": 146
+      "rank": 147
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5046/Thumbnail",
@@ -23070,7 +23222,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 27.08,
+      "score": 27.06,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 17.0,
@@ -23164,11 +23316,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 77.47,
-        "rank_within_role_peer_group": 147,
+        "role_peer_percentile": 77.31,
+        "rank_within_role_peer_group": 148,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 27.08,
-        "final_score": 27.08,
+        "role_adjusted_score": 27.06,
+        "final_score": 27.06,
         "public_metrics": {
           "Activity": 18.1,
           "Local Focus": 23.0,
@@ -23191,10 +23343,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 77.47,
-      "rank_within_role_peer_group": 147,
+      "role_peer_percentile": 77.31,
+      "rank_within_role_peer_group": 148,
       "role_peer_group_size": 649,
-      "final_score": 27.08,
+      "final_score": 27.06,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -23217,7 +23369,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5046/contact",
-      "rank": 147
+      "rank": 148
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/227/Thumbnail",
@@ -23227,7 +23379,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 27.06,
+      "score": 27.05,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 17.0,
@@ -23317,11 +23469,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 77.31,
-        "rank_within_role_peer_group": 148,
+        "role_peer_percentile": 77.16,
+        "rank_within_role_peer_group": 149,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 27.06,
-        "final_score": 27.06,
+        "role_adjusted_score": 27.05,
+        "final_score": 27.05,
         "public_metrics": {
           "Activity": 18.1,
           "Local Focus": 23.0,
@@ -23344,10 +23496,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 77.31,
-      "rank_within_role_peer_group": 148,
+      "role_peer_percentile": 77.16,
+      "rank_within_role_peer_group": 149,
       "role_peer_group_size": 649,
-      "final_score": 27.06,
+      "final_score": 27.05,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -23370,7 +23522,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/227/contact",
-      "rank": 148
+      "rank": 149
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5050/Thumbnail",
@@ -23380,7 +23532,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.99,
+      "score": 26.97,
       "variables": {
         "Constituency Work": 25.5,
         "Parliamentary Work": 12.2,
@@ -23470,11 +23622,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 77.16,
-        "rank_within_role_peer_group": 149,
+        "role_peer_percentile": 77.01,
+        "rank_within_role_peer_group": 150,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.99,
-        "final_score": 26.99,
+        "role_adjusted_score": 26.97,
+        "final_score": 26.97,
         "public_metrics": {
           "Activity": 10.21,
           "Local Focus": 26.92,
@@ -23497,10 +23649,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 77.16,
-      "rank_within_role_peer_group": 149,
+      "role_peer_percentile": 77.01,
+      "rank_within_role_peer_group": 150,
       "role_peer_group_size": 649,
-      "final_score": 26.99,
+      "final_score": 26.97,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -23523,7 +23675,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5050/contact",
-      "rank": 149
+      "rank": 150
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5356/Thumbnail",
@@ -23533,7 +23685,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.97,
+      "score": 26.95,
       "variables": {
         "Constituency Work": 25.5,
         "Parliamentary Work": 12.2,
@@ -23621,11 +23773,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 77.01,
-        "rank_within_role_peer_group": 150,
+        "role_peer_percentile": 76.85,
+        "rank_within_role_peer_group": 151,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.97,
-        "final_score": 26.97,
+        "role_adjusted_score": 26.95,
+        "final_score": 26.95,
         "public_metrics": {
           "Activity": 10.21,
           "Local Focus": 26.92,
@@ -23648,10 +23800,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 77.01,
-      "rank_within_role_peer_group": 150,
+      "role_peer_percentile": 76.85,
+      "rank_within_role_peer_group": 151,
       "role_peer_group_size": 649,
-      "final_score": 26.97,
+      "final_score": 26.95,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -23674,7 +23826,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5356/contact",
-      "rank": 150
+      "rank": 151
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/177/Thumbnail",
@@ -23684,7 +23836,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.95,
+      "score": 26.94,
       "variables": {
         "Constituency Work": 25.5,
         "Parliamentary Work": 12.2,
@@ -23773,11 +23925,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 76.85,
-        "rank_within_role_peer_group": 151,
+        "role_peer_percentile": 76.7,
+        "rank_within_role_peer_group": 152,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.95,
-        "final_score": 26.95,
+        "role_adjusted_score": 26.94,
+        "final_score": 26.94,
         "public_metrics": {
           "Activity": 10.21,
           "Local Focus": 26.92,
@@ -23800,10 +23952,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 76.85,
-      "rank_within_role_peer_group": 151,
+      "role_peer_percentile": 76.7,
+      "rank_within_role_peer_group": 152,
       "role_peer_group_size": 649,
-      "final_score": 26.95,
+      "final_score": 26.94,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -23826,7 +23978,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/177/contact",
-      "rank": 151
+      "rank": 152
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5156/Thumbnail",
@@ -23836,7 +23988,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.8,
+      "score": 26.79,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 16.2,
@@ -23930,11 +24082,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 76.7,
-        "rank_within_role_peer_group": 152,
+        "role_peer_percentile": 76.54,
+        "rank_within_role_peer_group": 153,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.8,
-        "final_score": 26.8,
+        "role_adjusted_score": 26.79,
+        "final_score": 26.79,
         "public_metrics": {
           "Activity": 16.79,
           "Local Focus": 23.0,
@@ -23957,10 +24109,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 76.7,
-      "rank_within_role_peer_group": 152,
+      "role_peer_percentile": 76.54,
+      "rank_within_role_peer_group": 153,
       "role_peer_group_size": 649,
-      "final_score": 26.8,
+      "final_score": 26.79,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -23983,7 +24135,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5156/contact",
-      "rank": 152
+      "rank": 153
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/4510/Thumbnail",
@@ -23993,7 +24145,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.79,
+      "score": 26.77,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 16.2,
@@ -24083,11 +24235,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 76.54,
-        "rank_within_role_peer_group": 153,
+        "role_peer_percentile": 76.39,
+        "rank_within_role_peer_group": 154,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.79,
-        "final_score": 26.79,
+        "role_adjusted_score": 26.77,
+        "final_score": 26.77,
         "public_metrics": {
           "Activity": 16.79,
           "Local Focus": 23.0,
@@ -24110,10 +24262,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 76.54,
-      "rank_within_role_peer_group": 153,
+      "role_peer_percentile": 76.39,
+      "rank_within_role_peer_group": 154,
       "role_peer_group_size": 649,
-      "final_score": 26.79,
+      "final_score": 26.77,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -24136,7 +24288,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/4510/contact",
-      "rank": 153
+      "rank": 154
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5110/Thumbnail",
@@ -24146,7 +24298,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.77,
+      "score": 26.76,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 16.2,
@@ -24240,11 +24392,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 76.39,
-        "rank_within_role_peer_group": 154,
+        "role_peer_percentile": 76.23,
+        "rank_within_role_peer_group": 155,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.77,
-        "final_score": 26.77,
+        "role_adjusted_score": 26.76,
+        "final_score": 26.76,
         "public_metrics": {
           "Activity": 16.79,
           "Local Focus": 23.0,
@@ -24267,10 +24419,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 76.39,
-      "rank_within_role_peer_group": 154,
+      "role_peer_percentile": 76.23,
+      "rank_within_role_peer_group": 155,
       "role_peer_group_size": 649,
-      "final_score": 26.77,
+      "final_score": 26.76,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -24293,7 +24445,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5110/contact",
-      "rank": 154
+      "rank": 155
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5339/Thumbnail",
@@ -24303,7 +24455,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.76,
+      "score": 26.74,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 16.2,
@@ -24394,11 +24546,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 76.23,
-        "rank_within_role_peer_group": 155,
+        "role_peer_percentile": 76.08,
+        "rank_within_role_peer_group": 156,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.76,
-        "final_score": 26.76,
+        "role_adjusted_score": 26.74,
+        "final_score": 26.74,
         "public_metrics": {
           "Activity": 16.79,
           "Local Focus": 23.0,
@@ -24421,10 +24573,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 76.23,
-      "rank_within_role_peer_group": 155,
+      "role_peer_percentile": 76.08,
+      "rank_within_role_peer_group": 156,
       "role_peer_group_size": 649,
-      "final_score": 26.76,
+      "final_score": 26.74,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -24447,7 +24599,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5339/contact",
-      "rank": 155
+      "rank": 156
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/4657/Thumbnail",
@@ -24457,7 +24609,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.74,
+      "score": 26.73,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 16.2,
@@ -24551,11 +24703,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 76.08,
-        "rank_within_role_peer_group": 156,
+        "role_peer_percentile": 75.93,
+        "rank_within_role_peer_group": 157,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.74,
-        "final_score": 26.74,
+        "role_adjusted_score": 26.73,
+        "final_score": 26.73,
         "public_metrics": {
           "Activity": 16.79,
           "Local Focus": 23.0,
@@ -24578,10 +24730,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 76.08,
-      "rank_within_role_peer_group": 156,
+      "role_peer_percentile": 75.93,
+      "rank_within_role_peer_group": 157,
       "role_peer_group_size": 649,
-      "final_score": 26.74,
+      "final_score": 26.73,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -24604,7 +24756,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/4657/contact",
-      "rank": 156
+      "rank": 157
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5355/Thumbnail",
@@ -24614,7 +24766,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.66,
+      "score": 26.64,
       "variables": {
         "Constituency Work": 25.5,
         "Parliamentary Work": 11.4,
@@ -24701,11 +24853,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 75.93,
-        "rank_within_role_peer_group": 157,
+        "role_peer_percentile": 75.77,
+        "rank_within_role_peer_group": 158,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.66,
-        "final_score": 26.66,
+        "role_adjusted_score": 26.64,
+        "final_score": 26.64,
         "public_metrics": {
           "Activity": 8.89,
           "Local Focus": 26.92,
@@ -24728,10 +24880,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 75.93,
-      "rank_within_role_peer_group": 157,
+      "role_peer_percentile": 75.77,
+      "rank_within_role_peer_group": 158,
       "role_peer_group_size": 649,
-      "final_score": 26.66,
+      "final_score": 26.64,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -24754,7 +24906,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5355/contact",
-      "rank": 157
+      "rank": 158
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/185/Thumbnail",
@@ -24764,7 +24916,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.64,
+      "score": 26.62,
       "variables": {
         "Constituency Work": 25.5,
         "Parliamentary Work": 11.4,
@@ -24853,11 +25005,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 75.77,
-        "rank_within_role_peer_group": 158,
+        "role_peer_percentile": 75.62,
+        "rank_within_role_peer_group": 159,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.64,
-        "final_score": 26.64,
+        "role_adjusted_score": 26.62,
+        "final_score": 26.62,
         "public_metrics": {
           "Activity": 8.89,
           "Local Focus": 26.92,
@@ -24880,10 +25032,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 75.77,
-      "rank_within_role_peer_group": 158,
+      "role_peer_percentile": 75.62,
+      "rank_within_role_peer_group": 159,
       "role_peer_group_size": 649,
-      "final_score": 26.64,
+      "final_score": 26.62,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -24906,7 +25058,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/185/contact",
-      "rank": 158
+      "rank": 159
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5096/Thumbnail",
@@ -24916,7 +25068,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.62,
+      "score": 26.61,
       "variables": {
         "Constituency Work": 25.5,
         "Parliamentary Work": 11.4,
@@ -25004,11 +25156,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 75.62,
-        "rank_within_role_peer_group": 159,
+        "role_peer_percentile": 75.46,
+        "rank_within_role_peer_group": 160,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.62,
-        "final_score": 26.62,
+        "role_adjusted_score": 26.61,
+        "final_score": 26.61,
         "public_metrics": {
           "Activity": 8.89,
           "Local Focus": 26.92,
@@ -25031,10 +25183,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 75.62,
-      "rank_within_role_peer_group": 159,
+      "role_peer_percentile": 75.46,
+      "rank_within_role_peer_group": 160,
       "role_peer_group_size": 649,
-      "final_score": 26.62,
+      "final_score": 26.61,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -25057,7 +25209,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/5096/contact",
-      "rank": 159
+      "rank": 160
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/4500/Thumbnail",
@@ -25067,7 +25219,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.61,
+      "score": 26.59,
       "variables": {
         "Constituency Work": 25.5,
         "Parliamentary Work": 11.4,
@@ -25157,11 +25309,11 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 75.46,
-        "rank_within_role_peer_group": 160,
+        "role_peer_percentile": 75.31,
+        "rank_within_role_peer_group": 161,
         "role_peer_group_size": 649,
-        "role_adjusted_score": 26.61,
-        "final_score": 26.61,
+        "role_adjusted_score": 26.59,
+        "final_score": 26.59,
         "public_metrics": {
           "Activity": 8.89,
           "Local Focus": 26.92,
@@ -25184,10 +25336,10 @@
       "confidence_label": "Moderate confidence",
       "score_model_version": "0.3.3",
       "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 75.46,
-      "rank_within_role_peer_group": 160,
+      "role_peer_percentile": 75.31,
+      "rank_within_role_peer_group": 161,
       "role_peer_group_size": 649,
-      "final_score": 26.61,
+      "final_score": 26.59,
       "public_metric_order": [
         "Activity",
         "Local Focus",
@@ -25210,7 +25362,7 @@
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
       "boost_url": "https://members.parliament.uk/member/4500/contact",
-      "rank": 160
+      "rank": 161
     },
     {
       "photo_url": "https://members-api.parliament.uk/api/Members/5313/Thumbnail",
@@ -25220,7 +25372,7 @@
       "role": "Backbench / standard MP",
       "role_note": "No public role evidence matched a specialist Commons role.",
       "grade": "F",
-      "score": 26.46,
+      "score": 26.44,
       "variables": {
         "Constituency Work": 21.0,
         "Parliamentary Work": 15.4,
@@ -25314,159 +25466,6 @@
           "No verified official outcome record has been detected yet."
         ],
         "role_peer_group": "Backbench / standard MP",
-        "role_peer_percentile": 75.31,
-        "rank_within_role_peer_group": 161,
-        "role_peer_group_size": 649,
-        "role_adjusted_score": 26.46,
-        "final_score": 26.46,
-        "public_metrics": {
-          "Activity": 15.47,
-          "Local Focus": 23.0,
-          "Delivery": 9.75,
-          "Public Value": 32.92,
-          "Proof": 55.0
-        },
-        "public_metric_order": [
-          "Activity",
-          "Local Focus",
-          "Delivery",
-          "Public Value",
-          "Proof"
-        ]
-      },
-      "base_public_score": 16.58,
-      "confidence_adjusted_score": 15.92,
-      "need_alignment_score": 50.0,
-      "need_alignment_label": "Neutral: no reliable context data",
-      "confidence_label": "Moderate confidence",
-      "score_model_version": "0.3.3",
-      "role_peer_group": "Backbench / standard MP",
-      "role_peer_percentile": 75.31,
-      "rank_within_role_peer_group": 161,
-      "role_peer_group_size": 649,
-      "final_score": 26.46,
-      "public_metric_order": [
-        "Activity",
-        "Local Focus",
-        "Delivery",
-        "Public Value",
-        "Proof"
-      ],
-      "public_metrics": {
-        "Activity": 15.47,
-        "Local Focus": 23.0,
-        "Delivery": 9.75,
-        "Public Value": 32.92,
-        "Proof": 55.0
-      },
-      "public_metric_rules": {
-        "Activity": "Parliamentary activity score combining formal activity metric, written questions, votes and auditable action records.",
-        "Local Focus": "Local-facing score combining constituency work, constituency-linked written questions and visible issue alignment.",
-        "Delivery": "Follow-through score combining delivery-track metric, follow-up records and verified official outcome records.",
-        "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
-        "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
-      },
-      "boost_url": "https://members.parliament.uk/member/5313/contact",
-      "rank": 161
-    },
-    {
-      "photo_url": "https://members-api.parliament.uk/api/Members/5164/Thumbnail",
-      "name": "Steff Aquarone",
-      "constituency": "North Norfolk",
-      "party": "Liberal Democrat",
-      "role": "Backbench / standard MP",
-      "role_note": "No public role evidence matched a specialist Commons role.",
-      "grade": "F",
-      "score": 26.44,
-      "variables": {
-        "Constituency Work": 21.0,
-        "Parliamentary Work": 15.4,
-        "Delivery Track": 15.0,
-        "Public Value": 12.74
-      },
-      "legal_flag": "",
-      "verdict": "Public score reflects strongest visible metric: Constituency Work. Weakest visible metric: Public Value.",
-      "source_url": "https://members.parliament.uk/member/5164/contact",
-      "raw": {
-        "member_id": 5164,
-        "registered_interests_count": 0,
-        "edms_count": 0,
-        "focus_items_count": 0,
-        "votes_count": 0,
-        "written_questions_count": 8,
-        "local_questions_count": 0,
-        "manual_source_records_count": 8,
-        "written_questions_total": 8,
-        "written_questions_local": 0,
-        "written_questions_by_department": {
-          "Department for Education": 3,
-          "Treasury": 3,
-          "Cabinet Office": 2
-        },
-        "oral_questions_total": 0,
-        "oral_questions_local": 0,
-        "commons_votes_total": 0,
-        "edms_signed": 0,
-        "bill_sponsor_count": 0,
-        "bill_backer_count": 0,
-        "committee_memberships_count": 0,
-        "committee_inquiries_count": 0,
-        "committee_publications_count": 0,
-        "registered_interests_total": 0,
-        "registered_interests_categories": {},
-        "speech_count": 0,
-        "local_speech_mentions": 0,
-        "total_office_spend": null,
-        "staffing_spend": null,
-        "travel_costs": null,
-        "accommodation_costs": null,
-        "cost_context_available": false,
-        "official_source_records_count": 8,
-        "parliament_source_records_count": 8,
-        "media_source_records_count": 0,
-        "mp_website_records_count": 0,
-        "promise_records_count": 0,
-        "action_records_count": 8,
-        "follow_up_records_count": 0,
-        "verified_outcome_records_count": 0,
-        "public_value_records_count": 0,
-        "evidence_strength_average": 80.0,
-        "source_diversity_count": 1,
-        "data_completeness_score": 40.0,
-        "media_dependency_ratio": 0.0,
-        "mp_self_claim_ratio": 0.0,
-        "interests_api_records_count": 0,
-        "interests_api_categories": {},
-        "interests_api_affects": "Proof only",
-        "score_model_version": "0.3.3",
-        "data_schema_version": "0.3.1",
-        "source_policy_version": "0.3.0",
-        "methodology_version": "0.3.3",
-        "base_public_score": 16.58,
-        "evidence_confidence_multiplier": 0.96,
-        "confidence_adjusted_score": 15.92,
-        "need_alignment_score": 50.0,
-        "need_alignment_label": "Neutral: no reliable context data",
-        "constituency_need_categories": [],
-        "mp_activity_categories": [
-          "education",
-          "employment_income",
-          "transport"
-        ],
-        "category_alignment_count": 0,
-        "category_alignment_ratio": 0.0,
-        "pre_peer_score": 21.03,
-        "confidence_label": "Moderate confidence",
-        "calculation_notes": [
-          "Base score uses visible public metrics and published weights.",
-          "The public UI exposes five calculable metrics: Activity, Local Focus, Delivery, Public Value and Proof.",
-          "Local conditions outside an MP's control are not directly scored.",
-          "Need alignment only tests whether visible public activity matches visible public context.",
-          "Role peer percentile compares MPs with broadly similar Commons roles.",
-          "Source diversity is thin; this is reflected in the Proof metric and methods panel.",
-          "No verified official outcome record has been detected yet."
-        ],
-        "role_peer_group": "Backbench / standard MP",
         "role_peer_percentile": 75.15,
         "rank_within_role_peer_group": 162,
         "role_peer_group_size": 649,
@@ -25476,7 +25475,7 @@
           "Activity": 15.47,
           "Local Focus": 23.0,
           "Delivery": 9.75,
-          "Public Value": 26.92,
+          "Public Value": 32.92,
           "Proof": 55.0
         },
         "public_metric_order": [
@@ -25509,7 +25508,7 @@
         "Activity": 15.47,
         "Local Focus": 23.0,
         "Delivery": 9.75,
-        "Public Value": 26.92,
+        "Public Value": 32.92,
         "Proof": 55.0
       },
       "public_metric_rules": {
@@ -25519,7 +25518,7 @@
         "Public Value": "Public-interest score combining public-value metric and breadth of visible public issue categories.",
         "Proof": "Source-backed proof score combining data completeness, official/parliamentary records, source diversity and source strength, with penalties for media/self-claim dependency."
       },
-      "boost_url": "https://members.parliament.uk/member/5164/contact",
+      "boost_url": "https://members.parliament.uk/member/5313/contact",
       "rank": 162
     },
     {
