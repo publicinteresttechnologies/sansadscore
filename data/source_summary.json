@@ -1,15 +1,15 @@
 {
-  "last_source_collection": "30 December 2026",
-  "generated_at": "2026-12-30T12:45:41.038865+00:00",
+  "last_source_collection": "31 December 2026",
+  "generated_at": "2026-12-31T13:06:15.427703+00:00",
   "summary_note": "Compact deploy-safe source summary. The full source ledger is retained in history when available but not deployed as a large static asset.",
   "connector_counts": {
-    "written_questions_api": 4600
+    "written_questions_api": 5000
   },
   "audit_status_counts": {
-    "no_match": 3543,
+    "no_match": 3535,
     "skipped_fast_mode": 6500,
     "todo_not_implemented": 650,
-    "used_in_score": 357
+    "used_in_score": 365
   },
   "members": [
     {
@@ -297,7 +297,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 13,
+          "records_found": 14,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -483,7 +483,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 13,
+      "source_records_count": 14,
       "source_audit_count": 17
     },
     {
@@ -1264,7 +1264,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 43,
+          "records_found": 46,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -1450,7 +1450,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 43,
+      "source_records_count": 46,
       "source_audit_count": 17
     },
     {
@@ -2824,7 +2824,35 @@
       "member_id": 5238,
       "mp_name": "Alex Ballinger",
       "constituency": "Halesowen",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 5238,
+          "mp_name": "Alex Ballinger",
+          "constituency": "Halesowen",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the potential risk of legal challenges to local authority gambling licensing decisions arising from the retention of the 'aim to permit' requir Gambling: Licensing 48654 Department for Digital, Culture, Medi…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5238,
+          "mp_name": "Alex Ballinger",
+          "constituency": "Halesowen",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the potential implications for the consistency of the gambling licensing framework of removing the 'aim to permit' requirement from Section 153 Gambling: Licensing 48653 Department for Digital, Culture, Medi…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5238,
+          "mp_name": "Alex Ballinger",
+          "constituency": "Halesowen",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department plans to include both Section 22 and Section 153 of the Gambling Act 2005 within the scope of its forthcoming consultation on removing the statutory aim to permit Gambling: Licensing 48649 Department for Digital, Culture, Media…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 5238,
@@ -2844,9 +2872,9 @@
           "constituency": "Halesowen",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 3,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -3031,7 +3059,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 3,
       "source_audit_count": 17
     },
     {
@@ -3105,7 +3133,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 6,
+          "records_found": 9,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -3291,7 +3319,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 6,
+      "source_records_count": 9,
       "source_audit_count": 17
     },
     {
@@ -3365,7 +3393,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 45,
+          "records_found": 51,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -3551,7 +3579,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 45,
+      "source_records_count": 51,
       "source_audit_count": 17
     },
     {
@@ -5244,7 +5272,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 20,
+          "records_found": 22,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -5430,7 +5458,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 20,
+      "source_records_count": 22,
       "source_audit_count": 17
     },
     {
@@ -5464,6 +5492,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the effectiveness of safety measures and improvements to such standards in multi-storey car parks in preventing deaths by suicide and serious inju Parking: Safety Measures 49541 Ministry of Housing, Communities…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5283,
+          "mp_name": "Alison Bennett",
+          "constituency": "Mid Sussex",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the Medicines and Healthcare Products Regulatory Agency has received an application to license Daraxonrasib for the treatment of pancreatic cancer; and what the expected timetable is for re Daraxonrasib 49579 Department of Health and Social Care 2026-12…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -5486,7 +5523,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 3,
+          "records_found": 4,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -5672,7 +5709,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 3,
+      "source_records_count": 4,
       "source_audit_count": 17
     },
     {
@@ -5746,7 +5783,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 21,
+          "records_found": 23,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -5932,7 +5969,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 21,
+      "source_records_count": 23,
       "source_audit_count": 17
     },
     {
@@ -7958,6 +7995,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, when he plans to respond to the letters of 15th October 2026 and 20 November 2026 from the hon. Member for Arundel and South Downs. Department for Business, Innovation, Science and Trade: Correspondence 51695 Department for Business, Innovation…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4874,
+          "mp_name": "Andrew Griffith",
+          "constituency": "Arundel and South Downs",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, when she plans to respond to respond to letters of 11 September and 11 November from the hon.Member for Arundel and South Downs. Members: Correspondence 48225 Department of Health and Social Care 2026-12-01T00:00:00 2026-12-03T00:00:00 {\"id\": 1966840, \"askingMe…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -7980,7 +8026,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 1,
+          "records_found": 2,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -8166,7 +8212,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 1,
+      "source_records_count": 2,
       "source_audit_count": 17
     },
     {
@@ -9850,7 +9896,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 30,
+          "records_found": 31,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -10036,7 +10082,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 30,
+      "source_records_count": 31,
       "source_audit_count": 17
     },
     {
@@ -10976,7 +11022,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 8,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -11162,7 +11208,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 8,
       "source_audit_count": 17
     },
     {
@@ -11924,7 +11970,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 8,
+          "records_found": 9,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -12110,7 +12156,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 8,
+      "source_records_count": 9,
       "source_audit_count": 17
     },
     {
@@ -12340,6 +12386,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, following the closure of the application window for the British Industrial Competitiveness Scheme, how many applications were received, broken down by (a) nation and region of the British Industrial Competitiveness Scheme 52863 Department for B…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5048,
+          "mp_name": "Antonia Bance",
+          "constituency": "Tipton and Wednesbury",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to point 4 of the Draft National Policy Statement for Data Centres, what assessment he has made of the potential merits of a Fair Work Charter as a mechanism to upho Data Centres: Conditions of Employment 47622 Department for Bus…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -12362,7 +12417,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 1,
+          "records_found": 2,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -12548,7 +12603,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 1,
+      "source_records_count": 2,
       "source_audit_count": 17
     },
     {
@@ -13782,7 +13837,35 @@
       "member_id": 4610,
       "mp_name": "Bambos Charalambous",
       "constituency": "Southgate and Wood Green",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 4610,
+          "mp_name": "Bambos Charalambous",
+          "constituency": "Southgate and Wood Green",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to tackle local variations in fertility support for people receiving cell therapy, including for preservation, storage policies and care and support. Fertility: Health Services 48544 Department of Health and Social Care 2026-…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4610,
+          "mp_name": "Bambos Charalambous",
+          "constituency": "Southgate and Wood Green",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to ensure that children and young people undergoing cell therapy treatment, including stem cell transplants and chimeric antigen receptor T-cell therapy, will ha Fertility: Health Services 48543 Department of Health and Socia…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4610,
+          "mp_name": "Bambos Charalambous",
+          "constituency": "Southgate and Wood Green",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of variations between the fertility preservation and storage policies of ICBs for patients undergoing medical treatment, including stem cell transplants and chimeric an Fertility: Health Services 48542 Department of Health and Socia…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 4610,
@@ -13802,9 +13885,9 @@
           "constituency": "Southgate and Wood Green",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 3,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -13989,7 +14072,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 3,
       "source_audit_count": 17
     },
     {
@@ -14537,7 +14620,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 43,
+          "records_found": 45,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -14723,7 +14806,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 43,
+      "source_records_count": 45,
       "source_audit_count": 17
     },
     {
@@ -15039,7 +15122,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 10,
+          "records_found": 12,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -15225,7 +15308,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 10,
+      "source_records_count": 12,
       "source_audit_count": 17
     },
     {
@@ -15819,7 +15902,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 197,
+          "records_found": 213,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -16005,7 +16088,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 197,
+      "source_records_count": 213,
       "source_audit_count": 17
     },
     {
@@ -16507,7 +16590,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 148,
+          "records_found": 160,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -16693,7 +16776,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 148,
+      "source_records_count": 160,
       "source_audit_count": 17
     },
     {
@@ -17210,6 +17293,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what consideration her Department has given to residents who wish to retain copper landline connections rather than transitioning to digital voice; what assurances it has provided to res Voice over Internet Protocol 51148 Department for Digital, Cult…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5186,
+          "mp_name": "Bradley Thomas",
+          "constituency": "Bromsgrove",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Defence: To ask the Secretary of State for Defence, what assessment he has made of the difference between the published daily rate of the Longer Separation Allowance and the net amount received by personnel after tax; what assessment he has made of the adequacy of Armed Forces: Pay 48045 Ministry of Defence 2026-11-30T00:00:00…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -17232,7 +17324,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -17418,7 +17510,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -18432,7 +18524,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 48,
+          "records_found": 51,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -18618,7 +18710,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 48,
+      "source_records_count": 51,
       "source_audit_count": 17
     },
     {
@@ -19472,7 +19564,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 6,
+          "records_found": 11,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -19658,7 +19750,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 6,
+      "source_records_count": 11,
       "source_audit_count": 17
     },
     {
@@ -21751,7 +21843,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 95,
+          "records_found": 100,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -21937,7 +22029,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 95,
+      "source_records_count": 100,
       "source_audit_count": 17
     },
     {
@@ -22011,7 +22103,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 22,
+          "records_found": 27,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -22197,7 +22289,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 22,
+      "source_records_count": 27,
       "source_audit_count": 17
     },
     {
@@ -23202,7 +23294,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 13,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -23388,7 +23480,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 13,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -27035,7 +27127,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 8,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -27221,7 +27313,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 8,
       "source_audit_count": 17
     },
     {
@@ -27962,7 +28054,53 @@
       "member_id": 165,
       "mp_name": "Clive Efford",
       "constituency": "Eltham and Chislehurst",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 165,
+          "mp_name": "Clive Efford",
+          "constituency": "Eltham and Chislehurst",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, if she will take steps to amend the Infected Blood Compensation Scheme regulations to allow the totality of evidence available in support of an affected claim to be submitted and considered together, without fir Infected Blood Compensation Scheme 37203 Cabinet Office 2026-10…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 165,
+          "mp_name": "Clive Efford",
+          "constituency": "Eltham and Chislehurst",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, if she will take steps to amend the Infected Blood Compensation Scheme regulations to allow family witness statements to be admissible as evidence in affected claims. Infected Blood Compensation Scheme 37202 Cabinet Office 2026-10-21T00:00:00 2026-10-26T00:00:00 {\"id\": 19519…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 165,
+          "mp_name": "Clive Efford",
+          "constituency": "Eltham and Chislehurst",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, whether the Government will amend the Infected Blood Compensation Scheme regulations to ensure that affected claimants are subject to the same evidential standards as infected claimants; and when she expects a d Infected Blood Compensation Scheme 37201 Cabinet Office 2026-10…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 165,
+          "mp_name": "Clive Efford",
+          "constituency": "Eltham and Chislehurst",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, whether the Government will issue clarification or amend the Infected Blood Compensation Scheme regulations to remove the requirement for families to provide historical documentary evidence of relevant cohabitat Infected Blood Compensation Scheme 37200 Cabinet Office 2026-10…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 165,
+          "mp_name": "Clive Efford",
+          "constituency": "Eltham and Chislehurst",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, whether will issue clarification to amend the Infected Blood Compensation Scheme regulations to permit the Infected Blood Compensation Authority to presume that affected family members met the relevant cohabitat Infected Blood Compensation Scheme 37199 Cabinet Office 2026-10…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 165,
@@ -27982,9 +28120,9 @@
           "constituency": "Eltham and Chislehurst",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 5,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -28169,7 +28307,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -29151,6 +29289,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to the Commonhold and Leasehold Reform Bill, whether she has had discussions with mortgage lenders about providing interim support to leaseholders who cannot obtai Leasehold 48413 Ministry of Housing, Communities and Local Gove…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4769,
+          "mp_name": "Daisy Cooper",
+          "constituency": "St Albans",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, on what date he will respond to the letter of 20 August from Hon. Member for St Albans, reference DC59031. Members: Correspondence 47339 Ministry of Justice 2026-11-27T00:00:00 2026-12-01T00:00:00 {\"id\": 1965478, \"askingMemberId\": 4769, \"askingMember\": null, \"house\": \"Commons…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -29173,7 +29320,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 8,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -29359,7 +29506,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 8,
       "source_audit_count": 17
     },
     {
@@ -31449,6 +31596,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether HM Treasury or HMRC have made an estimate of the projected effect of the Employment Rights Act on levels of self-employment. Self-employed 48787 Department for Business, Innovation, Science and Trade 2026-12-02T00:00:00 2026-12-04T00:00…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 3969,
+          "mp_name": "Damian Hinds",
+          "constituency": "East Hampshire",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she has taken to retore full maternity services safely in North Devon. Maternity Services: North Devon 47324 Department of Health and Social Care 2026-11-27T00:00:00 2026-12-01T00:00:00 {\"id\": 1965463, \"askingMemberId\": 3969, \"askingMember\": null, \"h…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -31471,7 +31627,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -31657,7 +31813,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -32547,6 +32703,24 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many young people his Department estimates will be eligible for the Jobs Guarantee in April 2027 in North East Somerset and Hanham constituency. Youth Guarantee: North East Somerset and Hanham 48162 Department for Work and Pensions 2026-12-01T00:00:00 2026-12-03…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 221,
+          "mp_name": "Dan Norris",
+          "constituency": "North East Somerset and Hanham",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, what estimate has made of the (a) number and (b) value of government contracts awarded through framework agreements in the last three years that were subsequently subcontracted in full or in part to SMEs, and wh Government Departments: Procurement 46740 Cabinet Office 2026-1…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 221,
+          "mp_name": "Dan Norris",
+          "constituency": "North East Somerset and Hanham",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, if she will commission a review into the use of approved-supplier frameworks across government, with particular reference to cases where (a) a quote from a local or small business has been declined, (b) the work Government Departments: Procurement 46729 Cabinet Office 2026-1…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -32569,7 +32743,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 3,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -32755,7 +32929,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 3,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -36207,7 +36381,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 42,
+          "records_found": 46,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -36393,7 +36567,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 42,
+      "source_records_count": 46,
       "source_audit_count": 17
     },
     {
@@ -36467,7 +36641,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 31,
+          "records_found": 34,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -36653,7 +36827,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 31,
+      "source_records_count": 34,
       "source_audit_count": 17
     },
     {
@@ -38054,6 +38228,24 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what estimate she has made of the number cataract procedures (a) per theatre session and (b) by surgeon operating in both NHS and private capacity during the past 12 months. Cataracts: Surgery 50362 Department of Health and Social Care 2026-12-07T00:00:00 2026-…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 429,
+          "mp_name": "Derek Twigg",
+          "constituency": "Widnes and Halewood",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Defence: To ask the Secretary of State for Defence, what steps his Department is taking to support the development of sovereign mission-autonomy software in the UK; and how this will be reflected in future defence procurement programmes. Unmanned Air Systems: Procurement 46577 Ministry of Defence 2026-11-25T00:00:00 2026-11-30…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 429,
+          "mp_name": "Derek Twigg",
+          "constituency": "Widnes and Halewood",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Defence: To ask the Secretary of State for Defence, what opportunities will be available for UK-based developers of autonomous aircraft and mission-autonomy software to participate in the Collaborative Combat Aircraft programme. Unmanned Air Systems: Procurement 46576 Ministry of Defence 2026-11-25T00:00:00 2026-11-30T00:00:00…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -38076,7 +38268,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 2,
+          "records_found": 4,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -38262,7 +38454,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 2,
+      "source_records_count": 4,
       "source_audit_count": 17
     },
     {
@@ -38529,7 +38721,26 @@
       "member_id": 5057,
       "mp_name": "Douglas McAllister",
       "constituency": "West Dunbartonshire",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 5057,
+          "mp_name": "Douglas McAllister",
+          "constituency": "West Dunbartonshire",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what progress has been made on considering responses to the consultation on expanding access to naloxone; and what assessment she has made of the potential benefits of increasing community access t Naloxone 48784 Department of Health and Social Care 2026-12-02T…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5057,
+          "mp_name": "Douglas McAllister",
+          "constituency": "West Dunbartonshire",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what measures are being implemented to reduce waiting times for radiotherapy treatment across the UK; and how her Department is supporting the NHS radiotherapy workforce to address regional dispari Radiotherapy: Waiting Lists 48448 Department of Health and Soci…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 5057,
@@ -38549,9 +38760,9 @@
           "constituency": "West Dunbartonshire",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 2,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -38736,7 +38947,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 2,
       "source_audit_count": 17
     },
     {
@@ -39732,7 +39943,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 32,
+          "records_found": 37,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -39918,7 +40129,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 32,
+      "source_records_count": 37,
       "source_audit_count": 17
     },
     {
@@ -39992,7 +40203,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 6,
+          "records_found": 9,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -40178,7 +40389,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 6,
+      "source_records_count": 9,
       "source_audit_count": 17
     },
     {
@@ -40252,7 +40463,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 10,
+          "records_found": 11,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -40438,7 +40649,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 10,
+      "source_records_count": 11,
       "source_audit_count": 17
     },
     {
@@ -40512,7 +40723,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 6,
+          "records_found": 7,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -40698,7 +40909,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 6,
+      "source_records_count": 7,
       "source_audit_count": 17
     },
     {
@@ -41374,6 +41585,24 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, on what dates the public consultation on the refresh of the National Flood and Coastal Erosion Risk Management Strategy is due to (a) begin and (b) conclude. Coastal Erosion and Flood Control 49507 Department for Environment, Food and Rural Affairs…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4781,
+          "mp_name": "Dr Luke Evans",
+          "constituency": "Hinckley and Bosworth",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to mitigate the potential impacts of flooding on Hinckley and Bosworth and North West Leicestershire for winter 2026-27. Floods: Leicestershire and Rutland 49506 Department for Environment, Food and Rural Affairs…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4781,
+          "mp_name": "Dr Luke Evans",
+          "constituency": "Hinckley and Bosworth",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of flooding on Hinckley and Bosworth and North West Leicestershire for winter 2026-27. Floods: Leicestershire and Rutland 49505 Department for Environment, Food and Rural Affairs 2026-12-03T00:00…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -41396,7 +41625,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 3,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -41582,7 +41811,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 3,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -42081,6 +42310,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, when she plans to introduce the B2 English requirement under the British National (Overseas) settlement route. Immigration: Hong Kong 50076 Home Office 2026-12-07T00:00:00 2026-12-10T00:00:00 {\"id\": 1968891, \"askingMemberId\": 5197, \"askingMember\": null, \"house\": \"…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5197,
+          "mp_name": "Dr Neil Shastri-Hurst",
+          "constituency": "Solihull West and Shirley",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, what consideration he has given to the potential merits of using a proportion of assets recovered through the Proceeds of Crime Act 2022 to increase funding for criminal legal aid and support the wider criminal j Proceeds of Crime: Legal Aid Scheme 48679 Ministry of Justice 2…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -42103,7 +42341,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 2,
+          "records_found": 3,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -42289,7 +42527,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 2,
+      "source_records_count": 3,
       "source_audit_count": 17
     },
     {
@@ -43860,7 +44098,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 8,
+          "records_found": 10,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -44046,7 +44284,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 8,
+      "source_records_count": 10,
       "source_audit_count": 17
     },
     {
@@ -45246,7 +45484,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 25,
+          "records_found": 26,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -45432,7 +45670,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 25,
+      "source_records_count": 26,
       "source_audit_count": 17
     },
     {
@@ -47187,6 +47425,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate she has made of the number of staff attending the office on each day of the week in (a) her Department and (b) her departmental government agencies and public bodies; and Department for Environment, Food and Rural Affairs: Remote Work…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4084,
+          "mp_name": "Esther McVey",
+          "constituency": "Tatton",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what estimate she has made of the number of staff attending the office on each day of the week in (a) her Department and (b) her departmental government agencies and public bodies; and what the maximum occupanc Department for Education: Remote Working 45111 Department for E…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -47209,7 +47456,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -47395,7 +47642,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -47949,6 +48196,24 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, whether all the proposals for coronial investigations of stillbirths set out in the 2019 consultation remain his policy. Coroners: Perinatal Mortality 51692 Ministry of Justice 2026-12-10T00:00:00 2026-12-14T00:00:00 {\"id\": 1970841, \"askingMemberId\": 4822, \"askingMember\": nul…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4822,
+          "mp_name": "Feryal Clark",
+          "constituency": "Enfield North",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what guidance her Department has issued under section 232 of the Housing Act 2004 to local authorities on determining reasonable fees for providing copies of licensing registers; Housing: Registration 44409 Ministry of Housing, Communities an…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4822,
+          "mp_name": "Feryal Clark",
+          "constituency": "Enfield North",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she has assessed the potential merits of a statutory requirement for local authorities to make their registers of licensed houses in multiple occupation publicly accessib Multiple Occupation: Registration 44408 Ministry of Housing, Co…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -47971,7 +48236,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 3,
+          "records_found": 6,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -48157,7 +48422,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 3,
+      "source_records_count": 6,
       "source_audit_count": 17
     },
     {
@@ -48231,7 +48496,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 10,
+          "records_found": 11,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -48417,7 +48682,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 10,
+      "source_records_count": 11,
       "source_audit_count": 17
     },
     {
@@ -51458,7 +51723,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 8,
+          "records_found": 12,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -51644,7 +51909,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 8,
+      "source_records_count": 12,
       "source_audit_count": 17
     },
     {
@@ -52676,7 +52941,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 12,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -52862,7 +53127,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 12,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -53334,6 +53599,24 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to House of Commons Commission: To ask the hon. Member for Blaenau Gwent and Rhymney, representing the House of Commons Commission, what assessment he has made of the potential impact of abolishing regional outreach teams for Parliamentary education in schools outside London. Parliament's Education Service 50007 House of Commons Commission 2026-12-0…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 3973,
+          "mp_name": "Grahame Morris",
+          "constituency": "Easington",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, what recent assessment he has made of the adequacy of pay for operational prison staff. Prisons: Staff 46019 Ministry of Justice 2026-11-24T00:00:00 2026-11-26T00:00:00 {\"id\": 1963701, \"askingMemberId\": 3973, \"askingMember\": null, \"house\": \"Commons\", \"memberHasInterest\": true…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 3973,
+          "mp_name": "Grahame Morris",
+          "constituency": "Easington",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the implications for his policies of the Enabling our isolation report, published by the Institute of Alcohol Studies; and whether he plans to make an ass Alcoholic Drinks: Delivery Services 49515 Department of Health…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -53356,7 +53639,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 3,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -53542,7 +53825,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 3,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -54090,7 +54373,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 48,
+          "records_found": 49,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -54276,7 +54559,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 48,
+      "source_records_count": 49,
       "source_audit_count": 17
     },
     {
@@ -54541,6 +54824,15 @@
           "constituency": "Gorton and Denton",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what technical verification tools are available to (a) Fraud and Compliance teams and (b) frontline Universal Credit Case Managers to detect AI-generated or digitally manipulated housing and childcare e Universal Credit: Fraud 53378 Department for Work and Pensions…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5447,
+          "mp_name": "Hannah Spencer",
+          "constituency": "Gorton and Denton",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, pursuant to the Answer of 10 December 2026 to Question 49153, how many breaches of the Department's Responsible AI Framework or Acceptable Use Policy involving the unverified use of generative AI have b Department for Work and Pensions: Artificial Intelligence 53377…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -54570,15 +54862,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how much statutory gambling levy funding has been allocated to administrative and operational costs in the 2025–26 and 2026–27 financial years, including civil servants’ salaries, staffi Gambling: Rehabilitation 51123 Department for Digital, Culture,…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5447,
-          "mp_name": "Hannah Spencer",
-          "constituency": "Gorton and Denton",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to improve access to choir services for children at state schools. Children: Choirs 51826 Department for Education 2026-12-10T00:00:00 2026-12-14T00:00:00 {\"id\": 1971129, \"askingMemberId\": 5447, \"askingMember\": null, \"house\": \"Commons\", \"…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -54601,7 +54884,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 16,
+          "records_found": 17,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -54787,7 +55070,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 16,
+      "source_records_count": 17,
       "source_audit_count": 17
     },
     {
@@ -55075,7 +55358,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 21,
+          "records_found": 23,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -55261,7 +55544,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 21,
+      "source_records_count": 23,
       "source_audit_count": 17
     },
     {
@@ -55809,7 +56092,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 9,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -55995,7 +56278,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 9,
       "source_audit_count": 17
     },
     {
@@ -56069,7 +56352,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 27,
+          "records_found": 33,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -56255,7 +56538,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 27,
+      "source_records_count": 33,
       "source_audit_count": 17
     },
     {
@@ -56329,7 +56612,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 13,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -56515,7 +56798,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 13,
       "source_audit_count": 17
     },
     {
@@ -58154,7 +58437,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 11,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -58340,7 +58623,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 11,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -61139,7 +61422,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 29,
+          "records_found": 30,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -61325,7 +61608,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 29,
+      "source_records_count": 30,
       "source_audit_count": 17
     },
     {
@@ -61399,7 +61682,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 185,
+          "records_found": 194,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -61585,7 +61868,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 185,
+      "source_records_count": 194,
       "source_audit_count": 17
     },
     {
@@ -61873,7 +62156,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 23,
+          "records_found": 24,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -62059,7 +62342,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 23,
+      "source_records_count": 24,
       "source_audit_count": 17
     },
     {
@@ -62133,7 +62416,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 14,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -62319,7 +62602,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 14,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -64672,7 +64955,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 13,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -64858,7 +65141,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 13,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -66514,7 +66797,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 71,
+          "records_found": 75,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -66700,7 +66983,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 71,
+      "source_records_count": 75,
       "source_audit_count": 17
     },
     {
@@ -67601,7 +67884,17 @@
       "member_id": 5036,
       "mp_name": "Jodie Gosling",
       "constituency": "Nuneaton",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 5036,
+          "mp_name": "Jodie Gosling",
+          "constituency": "Nuneaton",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the implications for her policies of the Fire Brigade Union's Five on a Fire Engine campaign. Fire and Rescue Services: Staff 49065 Ministry of Housing, Communities and Local Government 2026-12-02T00:00:00 2026…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 5036,
@@ -67621,9 +67914,9 @@
           "constituency": "Nuneaton",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 1,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -67808,7 +68101,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 1,
       "source_audit_count": 17
     },
     {
@@ -68791,6 +69084,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Scotland Office: To ask the Secretary of State for Scotland, what assessment his Department has made of the potential impact of the Scottish Government's proposed introduction of legal price caps on essential food items on the UK's Internal Market. Price Caps: Scotland 48367 Scotland Office 2026-12-01T00:00:00 2026-12-03T00:00:00 {\"id…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5358,
+          "mp_name": "John Cooper",
+          "constituency": "Dumfries and Galloway",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of the Scottish Government's proposed introduction of legal price caps on essential food items on the UK's Internal Food: Price Caps 48368 Department for Business, Innovation, Scie…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -68813,7 +69115,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 2,
+          "records_found": 3,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -68999,7 +69301,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 2,
+      "source_records_count": 3,
       "source_audit_count": 17
     },
     {
@@ -69929,7 +70231,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 17,
+          "records_found": 23,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -70115,7 +70417,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 17,
+      "source_records_count": 23,
       "source_audit_count": 17
     },
     {
@@ -72484,6 +72786,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what assessment she has made of whether the hourly funding rates paid to early years providers for Government-funded childcare entitlements are sufficient to meet increases in providers' operating costs arising Pre-school Education: Finance 48338 Department for Education 20…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5187,
+          "mp_name": "Josh Dean",
+          "constituency": "Hertford and Stortford",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, when her Department intends to publish information about initial teacher training bursaries for the 2027-28 academic year, including the subjects covered and the amounts available; and for what reason that info Teachers: Training 47690 Department for Education 2026-11-30T00…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -72506,7 +72817,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 1,
+          "records_found": 2,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -72692,7 +73003,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 1,
+      "source_records_count": 2,
       "source_audit_count": 17
     },
     {
@@ -75647,6 +75958,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, what discussions the Church Commissioners have had with church partners and humanitarian organisations on providing support to communities in Taybeh affected by reported attacks Christianity: West Bank 49238 Church Commissioners 2026-12-03T00…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4515,
+          "mp_name": "Kate Osamor",
+          "constituency": "Edmonton and Winchmore Hill",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what progress she has made on improving the effectiveness of self-exclusion arrangements for the land-based gambling sector in preventing gambling-related harm following the ministerial Gambling 48484 Department for Digital, Culture, Media and Sport…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -75669,7 +75989,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 1,
+          "records_found": 2,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -75855,7 +76175,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 1,
+      "source_records_count": 2,
       "source_audit_count": 17
     },
     {
@@ -76189,7 +76509,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 27,
+          "records_found": 31,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -76375,7 +76695,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 27,
+      "source_records_count": 31,
       "source_audit_count": 17
     },
     {
@@ -77738,6 +78058,15 @@
           "constituency": "Thirsk and Malton",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 30 November 2026, to Question 45527, on Water: Meters, whether her Department's support for innovative charging approaches includes the permanent adoption of Water Charges 49155 Department for Environment, Food and Rural A…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4474,
+          "mp_name": "Kevin Hollinrake",
+          "constituency": "Thirsk and Malton",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what proportion of upland SSSI features have an up-to-date condition assessment. Sites of Special Scientific Interest 48357 Department for Environment, Food and Rural Affairs 2026-12-01T00:00:00 2026-12-03T00:00:00 {\"id\": 1966672, \"askingMemberId\":…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -77767,15 +78096,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answers of 11 November 2026 to Questions 40539 and 40647, if she will amend the Explanatory Memorandum to the Heather and Grass etc. Burning (England) (Amendment) Regul Heather and Grass Etc. Burning (England) (Amendment) Regulation…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 4474,
-          "mp_name": "Kevin Hollinrake",
-          "constituency": "Thirsk and Malton",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of the closure of the MRC Prion Unit on the UK's capacity to (a) handle and analyse human and animal prions and (b) CJD: Research 51480 Department for Business, Innovation, Science…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -77798,7 +78118,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 48,
+          "records_found": 55,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -77984,7 +78304,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 48,
+      "source_records_count": 55,
       "source_audit_count": 17
     },
     {
@@ -78291,7 +78611,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 14,
+          "records_found": 17,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -78477,7 +78797,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 14,
+      "source_records_count": 17,
       "source_audit_count": 17
     },
     {
@@ -83869,7 +84189,17 @@
       "member_id": 5107,
       "mp_name": "Linsey Farnsworth",
       "constituency": "Amber Valley",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 5107,
+          "mp_name": "Linsey Farnsworth",
+          "constituency": "Amber Valley",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what funding will be made available to support the delivery of the Frailty and Dementia Modern Service Framework. Dementia: Community Health Services 49487 Department of Health and Social Care 2026-12-03T00:00:00 2026-12-07T00:00:00 {\"id\": 1967886, \"askingMembe…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 5107,
@@ -83889,9 +84219,9 @@
           "constituency": "Amber Valley",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 1,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -84076,7 +84406,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 1,
       "source_audit_count": 17
     },
     {
@@ -84364,7 +84694,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 9,
+          "records_found": 10,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -84550,7 +84880,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 9,
+      "source_records_count": 10,
       "source_audit_count": 17
     },
     {
@@ -84624,7 +84954,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 12,
+          "records_found": 13,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -84810,7 +85140,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 12,
+      "source_records_count": 13,
       "source_audit_count": 17
     },
     {
@@ -85514,6 +85844,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent representations he has made to the Government of Israel on reports of land appropriation and settlement expansion affecting the Nassar family farm. West Bank: Farms 52795 Foreign, Commonwealth and Development Office 2026-12-14…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5225,
+          "mp_name": "Lizzi Collinge",
+          "constituency": "Morecambe and Lunesdale",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, whether his Department records how many people are currently serving 'two strike' life sentences. Life Imprisonment: Reoffenders 47764 Ministry of Justice 2026-11-30T00:00:00 2026-12-02T00:00:00 {\"id\": 1966230, \"askingMemberId\": 5225, \"askingMember\": null, \"house\": \"Commons\",…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -85536,7 +85875,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 2,
+          "records_found": 3,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -85722,7 +86061,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 2,
+      "source_records_count": 3,
       "source_audit_count": 17
     },
     {
@@ -87574,7 +87913,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 25,
+          "records_found": 27,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -87760,7 +88099,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 25,
+      "source_records_count": 27,
       "source_audit_count": 17
     },
     {
@@ -91687,7 +92026,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 24,
+          "records_found": 27,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -91873,7 +92212,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 24,
+      "source_records_count": 27,
       "source_audit_count": 17
     },
     {
@@ -97696,7 +98035,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 162,
+          "records_found": 182,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -97882,7 +98221,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 162,
+      "source_records_count": 182,
       "source_audit_count": 17
     },
     {
@@ -98430,7 +98769,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -98616,7 +98955,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -99397,7 +99736,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 50,
+          "records_found": 54,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -99583,7 +99922,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 50,
+      "source_records_count": 54,
       "source_audit_count": 17
     },
     {
@@ -101593,7 +101932,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 18,
+          "records_found": 20,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -101779,7 +102118,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 18,
+      "source_records_count": 20,
       "source_audit_count": 17
     },
     {
@@ -102755,7 +103094,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 24,
+          "records_found": 25,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -102941,7 +103280,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 24,
+      "source_records_count": 25,
       "source_audit_count": 17
     },
     {
@@ -102984,6 +103323,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how much her Department has spent through the Uniformed Youth Fund in the financial years (a) 2024/25. and (b) 2025/26, and plans to spend in the financial years (i) 2026/27 and (II) 202 Youth Organisations: Finance 43843 Department for Digital, Cult…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4932,
+          "mp_name": "Mr Louie French",
+          "constituency": "Old Bexley and Sidcup",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how much her Department spent on (a) consultancy, (b) professional services, (c) external legal advice and (d) other contracted services in each financial year since 2018-19. Department for Digital, Culture, Media and Sport: Contracts 45851 Departmen…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -103006,7 +103354,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -103192,7 +103540,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -104411,7 +104759,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 36,
+          "records_found": 43,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -104597,7 +104945,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 36,
+      "source_records_count": 43,
       "source_audit_count": 17
     },
     {
@@ -104671,7 +105019,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 27,
+          "records_found": 31,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -104857,7 +105205,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 27,
+      "source_records_count": 31,
       "source_audit_count": 17
     },
     {
@@ -105833,7 +106181,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 14,
+          "records_found": 20,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -106019,7 +106367,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 14,
+      "source_records_count": 20,
       "source_audit_count": 17
     },
     {
@@ -106044,6 +106392,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, when his Department plans to publish the results from the Fireworks and pyrotechnics in the UK consultation that closed on 7th October. Fireworks: Regulation 52531 Department for Business, Innovation, Science and Trade 2026-12-14T00:00:00 2026-…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4820,
+          "mp_name": "Ms Abena Oppong-Asare",
+          "constituency": "Erith and Thamesmead",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, what steps she is taking to ensure regulatory compliance in animal testing facilities. Animal Experiments 47933 Home Office 2026-11-30T00:00:00 2026-12-02T00:00:00 {\"id\": 1966051, \"askingMemberId\": 4820, \"askingMember\": null, \"house\": \"Commons\", \"memberHasInterest…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -106066,7 +106423,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 2,
+          "records_found": 3,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -106252,7 +106609,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 2,
+      "source_records_count": 3,
       "source_audit_count": 17
     },
     {
@@ -107758,7 +108115,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 29,
+          "records_found": 32,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -107944,7 +108301,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 29,
+      "source_records_count": 32,
       "source_audit_count": 17
     },
     {
@@ -107987,6 +108344,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, what assessment had been made of the potential impact of raising the language requirement for settlement from B1 to B2 on British National (Overseas) visa holders. Immigration: Hong Kong 49011 Home Office 2026-12-02T00:00:00 2026-12-04T00:00:00 {\"id\": 1967343, \"as…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4869,
+          "mp_name": "Nadia Whittome",
+          "constituency": "Nottingham East",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to ensure that online platforms interpret the new pornography restrictions proportionately, and do not unnecessarily remove lawful, consensually produ Internet: Pornography 47625 Department for Digital, Culture, Me…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -108009,7 +108375,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -108195,7 +108561,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -109539,6 +109905,15 @@
           "constituency": "Poole",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps he is taking to ensure meaningful consultation with employers and training providers to ensure apprenticeship training is shaped around workforce needs. Apprentices 52668 Department for Work and Pensions 2026-12-14T00:00:00 2026-12-16T00:00:00 {\"id\": 1971…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5359,
+          "mp_name": "Neil Duncan-Jordan",
+          "constituency": "Poole",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what plans he has to publish a roadmap for the development and introduction of apprenticeship units and short courses by March 2027. Apprentices 52667 Department for Work and Pensions 2026-12-14T00:00:00 2026-12-16T00:00:00 {\"id\": 1971812, \"askingMemberId\": 5359, \"a…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -109568,15 +109943,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what guidance has his Department provided to pensioners who would like to donate their winter fuel allowance to charity; and what steps is his Department taking to enable them to do so. Winter Fuel Allowance 51667 Department for Work and Pensions 2026-12-10T00:00:00…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5359,
-          "mp_name": "Neil Duncan-Jordan",
-          "constituency": "Poole",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, what steps she is taking to ensure that people with fluctuating and non-visible conditions are assessed equitably and consistently for Blue Badges. Blue Badge Scheme 50920 Department for Transport 2026-12-08T00:00:00 2026-12-10T00:00:00 {\"id\": 1969698, \"askingMemberId\": 535…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -109599,7 +109965,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 24,
+          "records_found": 25,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -109785,7 +110151,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 24,
+      "source_records_count": 25,
       "source_audit_count": 17
     },
     {
@@ -109859,7 +110225,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 14,
+          "records_found": 16,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -110045,7 +110411,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 14,
+      "source_records_count": 16,
       "source_audit_count": 17
     },
     {
@@ -110789,7 +111155,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 116,
+          "records_found": 137,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -110975,7 +111341,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 116,
+      "source_records_count": 137,
       "source_audit_count": 17
     },
     {
@@ -111214,6 +111580,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to improve Child Maintenance Service response times. Child Maintenance Service 49311 Department for Work and Pensions 2026-12-03T00:00:00 2026-12-07T00:00:00 {\"id\": 1968111, \"askingMemberId\": 4407, \"askingMember\": null, \"house\": \"…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4407,
+          "mp_name": "Nigel Huddleston",
+          "constituency": "Droitwich and Evesham",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve waiting times for children’s ADHD assessments in Worcestershire. ADHD: Worcestershire 49313 Department of Health and Social Care 2026-12-03T00:00:00 2026-12-07T00:00:00 {\"id\": 1968113, \"askingMemberId\": 4407, \"aski…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -111236,7 +111611,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 2,
+          "records_found": 3,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -111422,7 +111797,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 2,
+      "source_records_count": 3,
       "source_audit_count": 17
     },
     {
@@ -112387,6 +112762,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, what number of people were (a) killed and (b) seriously injured in reported road collisions where a (i) poor and (ii) defective road surface was recorded as a contributory factor in each of the last five years, Roads: Accidents 49934 Department for Transport 2026-12-04T00:0…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5318,
+          "mp_name": "Olly Glover",
+          "constituency": "Didcot and Wantage",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, what additional funding is being given to a) Police and b) Probation Services in Oxfordshire to fund the additional levels of resource to effectively monitor the early release of prisoners under the Progression M Prisoners' Release: Oxfordshire 48053 Ministry of Justice 2026-…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -112409,7 +112793,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 6,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -112595,7 +112979,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 6,
       "source_audit_count": 17
     },
     {
@@ -113739,7 +114123,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 17,
+          "records_found": 18,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -113925,7 +114309,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 17,
+      "source_records_count": 18,
       "source_audit_count": 17
     },
     {
@@ -114483,7 +114867,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 51,
+          "records_found": 54,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -114669,7 +115053,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 51,
+      "source_records_count": 54,
       "source_audit_count": 17
     },
     {
@@ -115542,7 +115926,17 @@
       "member_id": 5208,
       "mp_name": "Perran Moon",
       "constituency": "Camborne and Redruth",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 5208,
+          "mp_name": "Perran Moon",
+          "constituency": "Camborne and Redruth",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, what steps the Government is taking to ensure that deaf people in Cornwall can receive emergency information and public safety warnings during major emergencies, if mobile phone networks, internet services, and Emergencies: Cornwall 45781 Cabinet Office 2026-11-23T00:00:00 2…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 5208,
@@ -115562,9 +115956,9 @@
           "constituency": "Camborne and Redruth",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 1,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -115749,7 +116143,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 1,
       "source_audit_count": 17
     },
     {
@@ -116718,7 +117112,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 17,
+          "records_found": 18,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -116904,7 +117298,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 17,
+      "source_records_count": 18,
       "source_audit_count": 17
     },
     {
@@ -117192,7 +117586,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 6,
+          "records_found": 12,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -117378,7 +117772,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 6,
+      "source_records_count": 12,
       "source_audit_count": 17
     },
     {
@@ -118201,6 +118595,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, whether she considered the needs and circumstances of asylum seekers fleeing persecution on the grounds of their sexual orientation or gender identity when planning the introduction of safe, legal rou Asylum: LGBT+ People 51325 Home Office 2026-12-09T00:00:00 2026…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 4471,
+          "mp_name": "Rachael Maskell",
+          "constituency": "York Central",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, what steps she is taking to help tackle the use of e-bikes in public spaces that have been modified or have had high powered conversions. Electric Bicycles 48101 Home Office 2026-12-01T00:00:00 2026-12-03T00:00:00 {\"id\": 1966932, \"askingMemberId\": 4471, \"askingMem…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -118223,7 +118626,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 6,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -118409,7 +118812,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 6,
       "source_audit_count": 17
     },
     {
@@ -120343,7 +120746,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 5,
+          "records_found": 7,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -120529,7 +120932,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 5,
+      "source_records_count": 7,
       "source_audit_count": 17
     },
     {
@@ -122625,7 +123028,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 9,
+          "records_found": 10,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -122811,7 +123214,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 9,
+      "source_records_count": 10,
       "source_audit_count": 17
     },
     {
@@ -123359,7 +123762,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 94,
+          "records_found": 95,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -123545,7 +123948,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 94,
+      "source_records_count": 95,
       "source_audit_count": 17
     },
     {
@@ -124057,7 +124460,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 26,
+          "records_found": 29,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -124243,7 +124646,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 26,
+      "source_records_count": 29,
       "source_audit_count": 17
     },
     {
@@ -125927,7 +126330,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 18,
+          "records_found": 24,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -126113,7 +126516,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 18,
+      "source_records_count": 24,
       "source_audit_count": 17
     },
     {
@@ -129033,7 +129436,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 6,
+          "records_found": 8,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -129219,7 +129622,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 6,
+      "source_records_count": 8,
       "source_audit_count": 17
     },
     {
@@ -130409,7 +130812,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 12,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -130595,7 +130998,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 12,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -131097,7 +131500,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 135,
+          "records_found": 152,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -131283,7 +131686,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 135,
+      "source_records_count": 152,
       "source_audit_count": 17
     },
     {
@@ -131357,7 +131760,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 16,
+          "records_found": 17,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -131543,7 +131946,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 16,
+      "source_records_count": 17,
       "source_audit_count": 17
     },
     {
@@ -133113,6 +133516,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Ministry of Justice: To ask the Secretary of State for Justice, when does HMCTS plan to act on the completed Directions Questionnaire submitted on 22nd August 2026 in connection with Court Claim reference N2QZ2D03 and HMCTS claim reference 88100085. Civil Proceedings 49870 Ministry of Justice 2026-12-04T00:00:00 2026-12-09T00:00:00 {\"id\":…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 242,
+          "mp_name": "Sir Christopher Chope",
+          "constituency": "Christchurch",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what was the cost to the public purse of loans and support provided to Versarien plc. Versarien: Finance 49459 Department for Business, Innovation, Science and Trade 2026-12-03T00:00:00 2026-12-08T00:00:00 {\"id\": 1967958, \"askingMemberId\": 242,…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -133135,7 +133547,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 4,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -133321,7 +133733,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 4,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -133355,6 +133767,24 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Wales Office: To ask the Secretary of State for Wales, what steps he is taking with Cabinet colleagues to strengthen Wales’s place in the Union. United Kingdom 902459 Wales Office 2026-12-01T00:00:00 2026-12-09T00:00:00 {\"id\": 1969952, \"askingMemberId\": 55, \"askingMember\": null, \"house\": \"Commons\", \"memberHasInterest\": false, \"date…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 55,
+          "mp_name": "Sir Desmond Swayne",
+          "constituency": "New Forest West",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, whether disciplinary action will be taken against officials responsible for promoting Max Balegde's TikTok video by liking it before it was removed. 10 Downing Street: Official Hospitality 46830 Cabinet Office 2026-11-25T00:00:00 2026-11-27T00:00:00 {\"id\": 1964019, \"askingMe…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 55,
+          "mp_name": "Sir Desmond Swayne",
+          "constituency": "New Forest West",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, what due diligence was undertaken when vetting influencer guests prior to the recent reception at 10 Downing Street. 10 Downing Street: Official Hospitality 46828 Cabinet Office 2026-11-25T00:00:00 2026-11-30T00:00:00 {\"id\": 1964017, \"askingMemberId\": 55, \"askingMember\": nul…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -133377,7 +133807,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 3,
+          "records_found": 5,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -133563,7 +133993,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 3,
+      "source_records_count": 5,
       "source_audit_count": 17
     },
     {
@@ -134537,6 +134967,15 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, when she plans to announce the successful bids to the Structures Fund. Structures Fund 902525 Department for Transport 2026-12-03T00:00:00 2026-12-10T00:00:00 {\"id\": 1970655, \"askingMemberId\": 152, \"askingMember\": null, \"house\": \"Commons\", \"memberHasInterest\": false, \"dateT…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 152,
+          "mp_name": "Sir Iain Duncan Smith",
+          "constituency": "Chingford and Woodford Green",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the adequacy of the Gambling Commission's powers to take enforcement action against websites that falsely claim to hold a Gambling Commission l Gambling: Internet 48583 Department for Digital, Culture, Media…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -134559,7 +134998,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 1,
+          "records_found": 2,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -134745,7 +135184,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 1,
+      "source_records_count": 2,
       "source_audit_count": 17
     },
     {
@@ -135489,7 +135928,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 59,
+          "records_found": 63,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -135675,7 +136114,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 59,
+      "source_records_count": 63,
       "source_audit_count": 17
     },
     {
@@ -138206,7 +138645,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 21,
+          "records_found": 27,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -138392,7 +138831,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 21,
+      "source_records_count": 27,
       "source_audit_count": 17
     },
     {
@@ -138407,6 +138846,15 @@
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact for patients with Ehlers-Danlos syndromes (EDS) and hypermobility spectrum disorders (HSD) in England of the new recommended classifications pub Musculoskeletal disorders 52406 Department of Health and Social…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5247,
+          "mp_name": "Sojan Joseph",
+          "constituency": "Ashford",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Cabinet Office: To ask the Minister for the Cabinet Office, what discussions the Government is having with international partners on agreeing commitments on AI safety at the G20 Summit in Miami. Artificial Intelligence: International Cooperation 49972 Cabinet Office 2026-12-04T00:00:00 2026-12-09T00:00:00 {\"id\": 1968261, \"askingMembe…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
@@ -138430,7 +138878,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 1,
+          "records_found": 2,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -138616,7 +139064,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 1,
+      "source_records_count": 2,
       "source_audit_count": 17
     },
     {
@@ -141742,7 +142190,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 178,
+          "records_found": 201,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -141928,7 +142376,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 178,
+      "source_records_count": 201,
       "source_audit_count": 17
     },
     {
@@ -142262,7 +142710,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 10,
+          "records_found": 16,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -142448,7 +142896,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 10,
+      "source_records_count": 16,
       "source_audit_count": 17
     },
     {
@@ -143174,7 +143622,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 29,
+          "records_found": 30,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -143360,7 +143808,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 29,
+      "source_records_count": 30,
       "source_audit_count": 17
     },
     {
@@ -143600,7 +144048,17 @@
       "member_id": 4089,
       "mp_name": "Tessa Munt",
       "constituency": "Wells and Mendip Hills",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 4089,
+          "mp_name": "Tessa Munt",
+          "constituency": "Wells and Mendip Hills",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what comparative estimate his Department has made of the quantity of packaging aluminium available for domestic recycling (a) now and (b) which was exported for recycling in 2024/2 Aluminium: Recycling 49341 Department for Business, Innovation,…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 4089,
@@ -143620,9 +144078,9 @@
           "constituency": "Wells and Mendip Hills",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 1,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -143807,7 +144265,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 1,
       "source_audit_count": 17
     },
     {
@@ -143881,7 +144339,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 24,
+          "records_found": 27,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -144067,7 +144525,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 24,
+      "source_records_count": 27,
       "source_audit_count": 17
     },
     {
@@ -149463,7 +149921,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 16,
+          "records_found": 22,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -149649,7 +150107,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 16,
+      "source_records_count": 22,
       "source_audit_count": 17
     },
     {
@@ -151063,7 +151521,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 8,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -151249,7 +151707,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 8,
       "source_audit_count": 17
     },
     {
