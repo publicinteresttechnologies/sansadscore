@@ -1,15 +1,15 @@
 {
-  "last_source_collection": "31 December 2026",
-  "generated_at": "2026-12-31T13:06:15.427703+00:00",
+  "last_source_collection": "01 January 2027",
+  "generated_at": "2027-01-01T13:31:51.463942+00:00",
   "summary_note": "Compact deploy-safe source summary. The full source ledger is retained in history when available but not deployed as a large static asset.",
   "connector_counts": {
     "written_questions_api": 5000
   },
   "audit_status_counts": {
-    "no_match": 3535,
+    "no_match": 3534,
     "skipped_fast_mode": 6500,
     "todo_not_implemented": 650,
-    "used_in_score": 365
+    "used_in_score": 366
   },
   "members": [
     {
@@ -944,6 +944,15 @@
           "constituency": "Waveney Valley",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her Department has had with the Pet Advertising Advisory Group on the forthcoming consultation on dog and cat breeding and sales; and whether her Department plans to w Pets: Animal Breeding 53204 Department for Environment, Food an…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5320,
+          "mp_name": "Adrian Ramsay",
+          "constituency": "Waveney Valley",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the implications for his policies of the report by Sense entitled Cost of living research 2026 Impossible choices: the extra costs of winter for families with disabled chi Energy: Prices 51696 Department for Work and Pensions 2026-12-1…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -973,15 +982,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, what safeguards will the Government put in place to ensure that the application of Section 7 of the Public Order Act 2023 to the life sciences supply chain, including animal breeding and supply establ Animal Experiments: Demonstrations 51850 Home Office 2026-12-10…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5320,
-          "mp_name": "Adrian Ramsay",
-          "constituency": "Waveney Valley",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether discussions have been had to consider the potential merits of allowing councils to retain 100% of Right to Buy receipts to replace sold homes on one-for-one basis. Right to Buy Scheme 49829 Ministry of Housing, Communities and Local G…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -1004,7 +1004,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 8,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -1190,7 +1190,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 8,
       "source_audit_count": 17
     },
     {
@@ -5783,7 +5783,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 23,
+          "records_found": 22,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -5969,7 +5969,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 23,
+      "source_records_count": 22,
       "source_audit_count": 17
     },
     {
@@ -14086,6 +14086,15 @@
           "constituency": "Brent West",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether Subsection 7 of Section 12A of the Water Industry Act 1991 applies to the current offer being put forward by London and Valley Water. London & Valley Water 52555 Department for Environment, Food and Rural Affairs 2026-12-14T00:00:00 2026-12…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 146,
+          "mp_name": "Barry Gardiner",
+          "constituency": "Brent West",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what estimate she has made of the number of (a) historic buildings, (b) galleries, (c), museums, (d) monuments and (e) significant landscapes that are at risk from (i) flooding, (ii) ext Cultural Heritage: Climate Change 49220 Department for Digital,…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -14115,15 +14124,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what scientific advice informed the removal on 4 December 2026 of references to clean air as a core asthma control measure and supplemental HEPA filtration as essential from page 13 of her Department’s statutor Children: Allergies 52138 Department for Education 2026-12-11T0…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 146,
-          "mp_name": "Barry Gardiner",
-          "constituency": "Brent West",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, when the results of the DfE-funded The Classroom Air Cleaning Technology (Class-ACT) study will be published. Schools: Air Conditioning 52751 Department for Education 2026-12-14T00:00:00 2026-12-17T00:00:00 {\"id\": 1971696, \"askingMemberId\": 146, \"askingMember\": null, \"house…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -14146,7 +14146,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 16,
+          "records_found": 17,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -14332,7 +14332,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 16,
+      "source_records_count": 17,
       "source_audit_count": 17
     },
     {
@@ -15122,7 +15122,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 12,
+          "records_found": 11,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -15308,7 +15308,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 12,
+      "source_records_count": 11,
       "source_audit_count": 17
     },
     {
@@ -15902,7 +15902,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 213,
+          "records_found": 212,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -16088,7 +16088,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 213,
+      "source_records_count": 212,
       "source_audit_count": 17
     },
     {
@@ -21783,6 +21783,15 @@
           "constituency": "Bridlington and The Wolds",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 26 November 2026 to Question 44657 on DEFRA: marketing, whether her Department holds information on which suppliers have been used to procure branded goods. Department for Environment, Food and Rural Affairs: Marketing 522…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5169,
+          "mp_name": "Charlie Dewhirst",
+          "constituency": "Bridlington and The Wolds",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, pursuant to the answer of 8 September 2026, to Question 23913, on Department for Education: Senior Civil Servants, how many Skills England staff away days have taken place in calendar year 2026 to date; Skills England: Training 51924 Department for Work and Pensions…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -21812,15 +21821,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 9 October 2026 to Question 24087 on FCDO: Flint Global, whether the correspondence was with James Purnell; and what the topic of the correspondence Foreign, Commonwealth and Development Office: Flint Global 47368…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5169,
-          "mp_name": "Charlie Dewhirst",
-          "constituency": "Bridlington and The Wolds",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 19 October 2026, to Question 32411, on Government Departments: Communication, how much each individual government department spent under the OSCAR Chart of Accounts code \"EXP - PURCHASE OF Government Departments: Communication 53187 Treasury 2026-12-15T…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -21843,7 +21843,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 100,
+          "records_found": 101,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -22029,7 +22029,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 100,
+      "source_records_count": 101,
       "source_audit_count": 17
     },
     {
@@ -27127,7 +27127,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 8,
+          "records_found": 7,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -27313,7 +27313,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 8,
+      "source_records_count": 7,
       "source_audit_count": 17
     },
     {
@@ -40663,6 +40663,15 @@
           "constituency": "North Herefordshire",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of the decision to place responsibility for farming and food in separate directorates as part of her Department's planned restructu Agriculture and Food Supply 49216 Department for Environment, F…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5249,
+          "mp_name": "Dr Ellie Chowns",
+          "constituency": "North Herefordshire",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 30 November 2026 to Question 45872, what measures are in place to ensure that the privacy, dignity and safety of trans people are maintained; whether the the protected cha Health Services: Transgender People 53403 Department of Health…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -40692,15 +40701,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with her European Union counterparts on the European Commission's initiative entitled Marketing standards - EU rules for the marketing of cider and perry. Cider: Marketing 51159 Department for Environment, Food and Rura…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5249,
-          "mp_name": "Dr Ellie Chowns",
-          "constituency": "North Herefordshire",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what recent discussions her Department has had with organisations representing (a) small and independent cider and perry producers and (b) consumers on proposals to introduce a minimum Fruit Juices: Cider 51156 Department for Environment, Food and…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -40723,7 +40723,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 7,
+          "records_found": 8,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -40909,7 +40909,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 7,
+      "source_records_count": 8,
       "source_audit_count": 17
     },
     {
@@ -48496,7 +48496,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 11,
+          "records_found": 10,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -48682,7 +48682,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 11,
+      "source_records_count": 10,
       "source_audit_count": 17
     },
     {
@@ -56352,7 +56352,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 33,
+          "records_found": 31,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -56538,7 +56538,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 33,
+      "source_records_count": 31,
       "source_audit_count": 17
     },
     {
@@ -88989,6 +88989,15 @@
           "constituency": "Stratford-on-Avon",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the main barriers to increasing public access to unregulated inland waterways. Inland Waterways: Access 53235 Department for Environment, Food and Rural Affairs 2026-12-15T00:00:00 2026-12-17T00:00:00 {\"id…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5122,
+          "mp_name": "Manuela Perteghella",
+          "constituency": "Stratford-on-Avon",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what role public access to inland waterways will have in the Access to Nature Green Paper. Inland Waterways: Access 53233 Department for Environment, Food and Rural Affairs 2026-12-15T00:00:00 2026-12-17T00:00:00 {\"id\": 1972464, \"askingMemberId\": 5…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -89018,15 +89027,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, for what reason the Government is considering changes to legislation relating to the religious reasons defence for the Kirpan. Knives: Crime 50192 Home Office 2026-12-07T00:00:00 2026-12-09T00:00:00 {\"id\": 1968807, \"askingMemberId\": 5122, \"askingMember\": null, \"ho…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5122,
-          "mp_name": "Manuela Perteghella",
-          "constituency": "Stratford-on-Avon",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, (a) what (i) evidence and (ii) policy advice her Department has received on the introduction of a Graduated Driver Licensing system in Great Britain; (b) whether any Government has previously taken a decision o Driving Licences: Young People 47744 Department for Transport 2…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -89049,7 +89049,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 5,
+          "records_found": 6,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -89235,7 +89235,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 5,
+      "source_records_count": 6,
       "source_audit_count": 17
     },
     {
@@ -102774,6 +102774,15 @@
           "constituency": "Maidenhead",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what assessment she has made of the risk that children have no suitable school place while a local authority reconsiders a placement the SEND Tribunal has quashed; and what steps she is taking to ensure interim Special Educational Needs: Tribunals 45295 Department for Educa…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5343,
+          "mp_name": "Mr Joshua Reynolds",
+          "constituency": "Maidenhead",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Home Office: To ask the Secretary of State for the Home Department, whether she has had recent discussions with her counterparts in EU member states on securing reciprocal access to expedited passport control facilities, including eGates, for British passport holders Immigration Controls: EU Countries 41603 Home Office 2026-11-10T…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -102803,15 +102812,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department's report on the HFC phasedown schedule will include a plan for managing legacy equipment during the planned transition to alternative gases. Hydrofluorocarbons 52811 Department for Environment, Food and Rural Affairs 2026-12-…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5343,
-          "mp_name": "Mr Joshua Reynolds",
-          "constituency": "Maidenhead",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when her Department plans to publish its report outlining next steps and summarising responses to the consultation on the current HFC phasedown schedule in Great Britain. Hydrofluorocarbons 52810 Department for Environment, Food and Rural Affairs 2…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -102834,7 +102834,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 12,
+          "records_found": 13,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -103020,7 +103020,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 12,
+      "source_records_count": 13,
       "source_audit_count": 17
     },
     {
@@ -123028,7 +123028,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 10,
+          "records_found": 9,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -123214,7 +123214,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 10,
+      "source_records_count": 9,
       "source_audit_count": 17
     },
     {
@@ -126010,6 +126010,15 @@
           "constituency": "East Antrim",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what scientific evidence supports the statement made ahead of the Prime Minister’s wildfire summit that restored peatlands act as natural firebreaks; and how many wildfires have occurr Peatlands: Fires 51789 Department for Environment, Food and Rur…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 1593,
+          "mp_name": "Sammy Wilson",
+          "constituency": "East Antrim",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of the potential implications for his policies of reports of discrimination against the Yezidi community in Armenia, including barriers affecting Armenia: Yazidis 53336 Foreign, Commonwealth and Development Off…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -126039,15 +126048,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Ministry of Defence: To ask the Secretary of State for Defence, what the cost will be of equipping Chinook helicopters and A400M aircraft for firefighting; how many aircraft will be available at readiness during the wildfire season; and what response time is planned for deplo A400M Aircraft and Chinook Helicopters: Fires 51792 Ministry of…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 1593,
-          "mp_name": "Sammy Wilson",
-          "constituency": "East Antrim",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to ensure the prioritisation of literacy within Government’s response to the Milburn Review. Literacy: Young People 51757 Department for Education 2026-12-10T00:00:00 2026-12-14T00:00:00 {\"id\": 1970807, \"askingMemberId\": 1593, \"askingMemb…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -126070,7 +126070,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 15,
+          "records_found": 16,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -126256,7 +126256,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 15,
+      "source_records_count": 16,
       "source_audit_count": 17
     },
     {
@@ -132595,7 +132595,17 @@
       "member_id": 3997,
       "mp_name": "Sir Alec Shelbrooke",
       "constituency": "Wetherby and Easingwold",
-      "sample_records": [],
+      "sample_records": [
+        {
+          "member_id": 3997,
+          "mp_name": "Sir Alec Shelbrooke",
+          "constituency": "Wetherby and Easingwold",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, further to the Answer of 19 November 20206 to Question 39956 on Agriculture: Fires, if she will publish a list of the environmental land management scheme actions which slow or stop th Agriculture: Fires 53405 Department for Environment, Food and R…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        }
+      ],
       "source_audit": [
         {
           "member_id": 3997,
@@ -132615,9 +132625,9 @@
           "constituency": "Wetherby and Easingwold",
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
-          "status": "no_match",
-          "records_found": 0,
-          "scored": false,
+          "status": "used_in_score",
+          "records_found": 1,
+          "scored": true,
           "diagnostic_only": false,
           "context_only": false
         },
@@ -132802,7 +132812,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 0,
+      "source_records_count": 1,
       "source_audit_count": 17
     },
     {
@@ -135868,6 +135878,15 @@
           "constituency": "South Holland and The Deepings",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how much her Department has spent on advertising on (a) Instagram (b) Facebook and (c) YouTube in each of the last three years. Department for Environment, Food and Rural Affairs: Social Media 48209 Department for Environment, Food and Rural Affair…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 350,
+          "mp_name": "Sir John Hayes",
+          "constituency": "South Holland and The Deepings",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, whether her Department permits civil servants to use AI agents. Department for Transport: Artificial Intelligence 51173 Department for Transport 2026-12-09T00:00:00 2026-12-14T00:00:00 {\"id\": 1970285, \"askingMemberId\": 350, \"askingMember\": null, \"house\": \"Commons\", \"memberH…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -135897,15 +135916,6 @@
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what recent steps she has taken to reverse the declining bat population. Bats: Conservation 53205 Department for Environment, Food and Rural Affairs 2026-12-15T00:00:00 2026-12-17T00:00:00 {\"id\": 1972436, \"askingMemberId\": 350, \"askingMember\": null…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 350,
-          "mp_name": "Sir John Hayes",
-          "constituency": "South Holland and The Deepings",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department permits civil servants to use AI agents. Department of Health and Social Care: Artificial Intelligence 51171 Department of Health and Social Care 2026-12-09T00:00:00 2026-12-14T00:00:00 {\"id\": 1970283, \"askingMemberId\": 350, \"askingMember…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
       "source_audit": [
@@ -135928,7 +135938,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 63,
+          "records_found": 64,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -136114,7 +136124,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 63,
+      "source_records_count": 64,
       "source_audit_count": 17
     },
     {
@@ -140902,6 +140912,24 @@
           "constituency": "Torbay",
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department plans to take in the first six months of 2027 to develop proposals for increasing public access to inland waterways. Inland Waterways: Access 53351 Department for Environment, Food and Rural Affairs 2026-12-15T00:00:00 202…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5066,
+          "mp_name": "Steve Darling",
+          "constituency": "Torbay",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
+          "summary": "Written question to Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 12 October 2026 to Question 30086, what progress her Department has made in exploring the potential merits of increasing public access onto unregulated waterw Inland Waterways: Access 53350 Department for Environment, Food…",
+          "source_url": "https://questions-statements.parliament.uk/written-questions"
+        },
+        {
+          "member_id": 5066,
+          "mp_name": "Steve Darling",
+          "constituency": "Torbay",
+          "source_connector": "written_questions_api",
+          "source_type": "official_parliament_written_question",
           "summary": "Written question to Department for Education: To ask the Secretary of State for Education, whether she plans to consult school leaders before implementing changes to the PE and Sport Premium for primary schools. PE and Sport Premium 31754 Department for Education 2026-10-09T00:00:00 2026-10-13T00:00:00 {\"id\": 1945757, \"askingMemberId\": 5066, \"askingMember\": null,…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         },
@@ -140921,24 +140949,6 @@
           "source_connector": "written_questions_api",
           "source_type": "official_parliament_written_question",
           "summary": "Written question to Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what progress her Department has made on plans for the provision of a solar farm to power Torbay Hospital. Torbay Hospital 52819 Department of Health and Social Care 2026-12-14T00:00:00 2026-12-16T00:00:00 {\"id\": 1971664, \"askingMemberId\": 5066, \"askingMember\":…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5066,
-          "mp_name": "Steve Darling",
-          "constituency": "Torbay",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Transport: To ask the Secretary of State for Transport, what her department is doing to increase capacity on the rail corridor between Didcot and Wootton Bassett. Great Western Main Line 51853 Department for Transport 2026-12-10T00:00:00 2026-12-14T00:00:00 {\"id\": 1971156, \"askingMemberId\": 5066, \"askingMember\": null, \"house\": \"…",
-          "source_url": "https://questions-statements.parliament.uk/written-questions"
-        },
-        {
-          "member_id": 5066,
-          "mp_name": "Steve Darling",
-          "constituency": "Torbay",
-          "source_connector": "written_questions_api",
-          "source_type": "official_parliament_written_question",
-          "summary": "Written question to Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to resolve issues with Access to Work and ensure support workers are paid before Christmas. Access to Work Programme: Staff 49928 Department for Work and Pensions 2026-12-04T00:00:00 2026-12-08T00:00:00 {\"id\": 1968317, \"askingMemb…",
           "source_url": "https://questions-statements.parliament.uk/written-questions"
         }
       ],
@@ -140962,7 +140972,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 13,
+          "records_found": 15,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -141148,7 +141158,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 13,
+      "source_records_count": 15,
       "source_audit_count": 17
     },
     {
@@ -142190,7 +142200,7 @@
           "connector": "written_questions_api",
           "source_name": "Written Questions API",
           "status": "used_in_score",
-          "records_found": 201,
+          "records_found": 198,
           "scored": true,
           "diagnostic_only": false,
           "context_only": false
@@ -142376,7 +142386,7 @@
           "context_only": false
         }
       ],
-      "source_records_count": 201,
+      "source_records_count": 198,
       "source_audit_count": 17
     },
     {
